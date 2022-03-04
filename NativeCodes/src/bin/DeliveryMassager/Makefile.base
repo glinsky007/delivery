@@ -1,0 +1,34 @@
+ROOT_DIR	= ../../..
+BIN_NAME	= deliveryMassager analyseOutputCompacter eclipseXsection getCholeskySafeTest 
+
+# Third party libraries..
+# library requires  
+#                   glib-2.0, libxml2-devel  (standard with Redhat, GNOME, fink)
+# ATLAS (should be in CSIRO tree) 
+# ATLAS has equivalents in OSX's "Accelerate" framework
+#
+
+BIN_CFLAGS  = `xml2-config --cflags` `pkg-config --cflags glib-2.0` 
+COMMON_LIBS = `pkg-config --libs glib-2.0` `xml2-config --libs` -lECLIO -lcommandline -lkdtree -lcgeom -lNR -lm
+
+ifeq (Darwin,$(findstring Darwin,$(CSIRO_OSTYPE)))
+#   JG - not convinced this doesn't cause linking issues....
+#	BIN_LDFLAGS =  -faltivec -framework Accelerate $(COMMON_LIBS) 
+    BIN_LDFLAGS =  -framework Accelerate $(COMMON_LIBS) 	
+else
+	BIN_LDFLAGS	= -L../../lib/ATLAS/lib/$(CSIRO_OSTYPE) -llapack -lcblas -latlas $(COMMON_LIBS) 
+	BIN_CFLAGS  += -I../ATLAS/include/$(CSIRO_OSTYPE) -I../ATLAS/include/ 
+endif
+
+
+BIN_SOURCES	= deliveryMassager.c analyseOutputCompacter.c eclipseXsection.c getCholeskySafeTest.c
+#             also stripe_decorator.c for experiments
+
+AUX_SOURCES	= clapack_cblas_wrappers.c errorHandler.c util.c modified_left_Cholesky.c massager.c \
+			  xmlParser.c variogram.c solver.c decorator.c eclipseHandler.c upperTriangleMatrices.c \
+			  coarseGridMaker.c su_util.c
+
+
+
+
+include $(ROOT_DIR)/config/Makefile.bins

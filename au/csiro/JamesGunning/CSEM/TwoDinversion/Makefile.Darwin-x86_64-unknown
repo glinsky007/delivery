@@ -1,0 +1,8 @@
+# Plat-dependent things...
+# preferred...
+# CSHAREDLIBFLAG =  -dynamiclib -framework JavaVM 
+COPTIONS = -O3 -ffast-math -dynamiclib -single_module -fPIC -arch i386 -arch x86_64 -arch ppc
+INCLUDEPATH = -I/System/Library/Frameworks/JavaVM.framework/Headers
+JNILIBSUFFIX = jnilib
+RANLIB = ranlib
+

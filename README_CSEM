@@ -1,0 +1,190 @@
+This CSEM branches of the delivery tree code can perform 1D CSEM
+inversion roughly as described in the Geophysics paper " Resolution
+and Uncertainty in 1D CSEM inversion: a Bayesian approach and
+open-source implementation" Gunning, J, Glinsky M, and Hedditch, J (in
+press). As available in revision with extra appendices on the delivery
+website. Nearly all the code is in the subbranches
+au/csiro/JamesGunning/CSEM/*.
+
+Simple examples are provided in the directories
+au/csiro/JamesGunning/Tests/CSEMTests/OneDTests/* relative to the top
+of the tarball tree. The layout of these examples will be familiar to
+people used to running Scripps' OCCAM codes, and the meanings of most things
+are roughly the same, so "deliveryCSEM" is a sort of plug-in alternative
+to OCCAM, but with a Bayesian spin and plenty of other features.
+
+The code has been mainly developed and tested using a high-quality
+legacy 1D CSEM kernel from Scripps, which presumes 1 sea-layer, and
+computes E fields at the seafloor. This kernel is the CSEM heart of
+the well known OCCAM code from Scripps. Modest levels of testing with
+this kernel have been done. A newer, more flexible kernel from Kerry
+Key has also been ported (E,B fields, variable sea layers etc), but
+only very few tests have been performed on this.  File formats have
+been designed to be reasonably compatible with the scripps
+formulations, but some entries make no sense in the Bayesian context,
+so are ignored. A reasonable level of control of deliveryCSEM via
+commandline flags is usual.
+
+Some comments below depend on which kernel you run, but some 
+pertain to both codes, or the plotting routines.
+
+LEGACY KERNEL ("OLD STYLE")
+
+Inversions require a startup file, model file and data file. The
+startup file controls everything, and usually has the format line
+
+FORMAT: OCCAMITER_1.0
+In terms of the way deliveryCSEM works, the startup fields
+DATE/TIME, DEBUG LEVEL: ITERATION, RLAST, TLAST, IFFTOL
+do nothing. We retain these for input file compatibility with OCCAM.
+MAX ITER      is the maximum number of outer iterations
+REQ TOL       is meaningful if the code is run in Newman/creeping style, else ignored. 1 is always safe
+IRUF          means the same as in OCCAM, but if "Bayesian smoothing" is used, it 
+              is overriden by the exponential prior as per the paper.
+NO. PARAMS.   usually the number of subsea layers
+
+The last line in the file is a set of startup values, in log_10(rho). Zero is often
+a decent guess (1 Ohm.m).
+
+Remember default bounds on parameters are [-0.1,4]. Modify with the command lines --NB, or --bounds lwr upper
+
+The Model file has the same format as OCCAM, with obvious meanings. Negative
+resistivities flag free parameters. Positive resistivities are actual values in Ohm.m
+
+The data file has the same format as legacy OCCAM, but I've added 4
+new types of data (types 14-17), so the format is roughly this (pasted
+from Scripps documents):
+
+FORMAT:           OCCAM1DDATA_1.0
+DESCRIPTION:      test data set
+NUM DATA:         30
+Type   Datum   Std Error  p2 p3 p4 p5 p6 <--- fixed data parameters (freq, etc)
+............
+............
+
+For CSEM:
+
+  p2 = range
+  p3 = frequency
+  p4 = azimuth
+  p5 = rotation
+  p6 = transmitter height
+
+Type:
+
+   1 = linear magnitude of erho term
+   2 = phase of erho term
+   3 = linear magnitude of ephi term
+   4 = phase of ephi term
+   5 = log10 of magnitude of erho term
+   6 = log10 of magnitude of ephi term
+   7 = log10 magnitude of major axis of polarization elipse
+   8 = linear magnitude of major axis of polarization elipse
+   9 = log10 of erho component
+  10 = log10 of ephi component
+  11 = log10 of strike perpendicular component
+  12 = log10 of strike parallel component
+  13 = log10 of single component data
+  14 = Re(erho)   [delivery_CSEM extras]
+  15 = Im(erho)   [delivery_CSEM extras]
+  16 = Re(ephi)   [delivery_CSEM extras]
+  17 = Im(ephi)   [delivery_CSEM extras]
+
+Absolutely no MT functionality has been tested or tried under deliveryCSEM, tho'
+likely much of the kernel ability carries over.
+
+Nearly all of our tests and development so far have used mainly data types 1 and 2. 
+
+
+NEW SCRIPPS KERNEL
+Kerry key's new kernel can compute E and B fields in any
+layer, and can deliver derivatives with respect to sea-layers as
+well. Use of this new kernel is flagged by supplying commandline --NS.
+I have only just got the functionality operating with the new
+kernel. Tests using fixed air and sea layers so far look
+OK. Negligible testing has occurred with variable or many sea layers
+(thermocline). Due to incompleteness of the translation/interfacng,
+the computational efficiency will be far better if data is rejigged to
+have one transmitter and many receivers (use reciprocity). 
+Formats for the new kernel are all as per Kerry's document
+"OCCAM1DCSEM: An inversion Program for Generating Smooth 1D Models
+from Controlled-Source Elecromagnetic Data". A few comments on the
+formats used in Scripps new engine:
+
+Startup file/Iteration file:
+
+The Stepsize and Model limits values in this file are also ignored. I do
+bound constraints differently.
+
+Model file:
+No special remarks
+
+Data file:
+Currently we parse for data files of format
+EMDATA_1.1. The code supports the CSEM subset of this data format, but
+extra features like the Procrustes rotation etc are not yet implemented.
+The Data columns are typically:
+! Type    Freq#      Tx#      Rx#            Data        StdError        Response        Residual
+
+The type codes may be integers or (case insensitive) strings. For CSEM data these are: 
+Int-code String-code description
+1      RealEx      Real      Ex
+2      ImagEx      Imaginary Ex
+3      RealEy      Real      Ey
+4      ImagEy      Imaginary Ey
+5      RealEz      Real      Ez
+6      ImagEz      Imaginary Ez
+11      RealBx      Real     Bx
+12      ImagBx      Imaginary Bx
+13      RealBy      Real      By
+14      ImagBy      Imaginary By
+15      RealBz      Real      Bz
+16      ImagBz      Imaginary Bz
+21      AmpEx      Amplitude  Ex
+22      PhsEx      Phase      Ex
+23      AmpEy      Amplitude  Ey
+24      PhsEy      Phase      Ey
+25      AmpEz      Amplitude  Ez
+26      PhsEz      Phase      Ez
+31      AmpBx      Amplitude  Bx
+32      PhsBx      Phase      Bx
+33      AmpBy      Amplitude  By
+34      PhsBy      Phase      By
+35      AmpBz      Amplitude  Bz
+36      PhsBz      Phase Bz
+
+so these are significantly different to the legacy codes. At present,
+few of these have been tested, excepting the cases in the example
+files/directories. No support is offered for MT codes at present.
+
+Lumped transmitter heights (old kernel). 
+Large speed increases are possible by
+splining the fast Hankel transforms when data groups share transmitter
+heights above seafloor. Since this often varies only a little, a much
+faster forward model is possible if we accept lumping the data into
+transmitter-height buckets, and using the mean bucket height in the
+spline. The bucket width is presently 10m, but this can be disabled
+with --no-TH-approx. If you're nervous about the effects, test with
+--TH-approx-test. 
+
+
+
+
+PLOTTING 
+The java graphing utility csem1Dplotter sorts data by
+"range" so plots of (e.g. legacy) |Erho| sorted by range are typically easily
+understood. Very little graphics testing of e.g. broadside data, other
+fields etc have been done. Many things might look quite fine, but
+there will be surprises. For the New Scripps formats, simple ordering
+by transmitter-receiver offset is used, and everything thrown on to
+the one graph. Again, little testing or development of the more exotic
+possibilities of the EMDATA_1.1 format have been tried.
+
+
+
+
+
+
+
+
+

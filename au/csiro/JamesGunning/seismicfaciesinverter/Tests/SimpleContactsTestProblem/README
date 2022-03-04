@@ -1,0 +1,38 @@
+# Typical runs are
+
+# (see partitioning, first trace...)
+
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo near-stack.tracl=1.su,wavelet.su,10 tracl,cdp trends.txt -b 0,0 -f .82 -S -F
+
+# plot graphs (you need posix environment, awk, and plotutils for this....)
+awk '/#/{print}$1!~/#/{print $1,$3}' priorSamples3col.0.txt.Zcontours.txt priorSamples3col.0.txt mhat3col.1.txt mhat3col.0.txt | gr -X 'vp(m/s)' -Y 'rho(gm/cc)' -
+
+# Full inversion (1 stack)
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo near-stack.su,wavelet.su,10 tracl,cdp trends.txt -b 1,1 -f .82
+
+# full inversion (2-stack seems to help)...
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo near-stack.su,wavelet.su,10:far-stack.su,wavelet.su,40 tracl,cdp trends.txt -b 1,1 -f .82 -F -q
+
+
+# see it....(swap if needed)
+cat inversion_image.vp.bin | swapbytes | blockximage n1=126 n2=15 &
+
+----------------------------------------------------------------------------------------------
+
+# Data construction
+# model made from Delivery example, with, e.g.
+delivery -v 2 -p -m model_traces.su ModelDescription.xml --make-synthetic 40 4 1.9 2.4
+
+# cp seismic, & set 'pick header word' in synthetics
+cat near_stack_synth.su | sushw key=mark a=38 b=2.45 > near-stack.su
+cat far_stack_synth.su | sushw key=mark a=38 b=2.45 > far-stack.su
+
+# see model
+deliveryAnalyser -i realisations.su -l -G
+
+# see scatterplots of shale, for example
+delivery -v 2 -RWS -m model_traces.su ModelDescription.xml -IS -II -AIS -N 5000 --trace-filter 'tracl=1'
+deliveryAnalyser -i realisations.su -p-ascii2 vs_m vp_m 1 -G
+
+# get regressions etc (uses |stat package)
+deliveryAnalyser -i realisations.su -p-ascii2 vs_m vp_m 1 | regress

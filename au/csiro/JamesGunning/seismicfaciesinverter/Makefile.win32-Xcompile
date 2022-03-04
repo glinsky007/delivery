@@ -1,0 +1,10 @@
+# Experimental cross-compile makefile macros: building 32bit XP libs from linux
+# Current status: seems to build OK: -static-libgcc seems necessary to build 
+# standalone shippable dlls
+
+CSHAREDLIBFLAG = -shared -static-libgcc
+INCLUDEPATH = -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/win32 -I$(JAVA_HOME)/include/linux
+RANLIB = i686-pc-mingw32-ranlib
+DYLIBSUFFIX = dll
+CXX = i686-pc-mingw32-g++
+PIC =

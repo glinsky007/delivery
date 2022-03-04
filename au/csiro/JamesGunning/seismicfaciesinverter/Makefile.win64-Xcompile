@@ -1,0 +1,15 @@
+# Experimental cross-compile makefile macros: building 64bit XP libs from linux
+# Current status: seems to build OK: -static-libgcc seems necessary to build 
+# standalone shippable dlls
+
+CSHAREDLIBFLAG = -shared -static-libgcc
+INCLUDEPATH = -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/win32 -I$(JAVA_HOME)/include/linux
+DYLIBSUFFIX = dll
+PIC = 
+# from RPMs
+#RANLIB = x86_64-pc-mingw32-ranlib
+#CXX = x86_64-pc-mingw32-g++
+# works ok, using  mingw-w64-bin_x86_64-linux_20101003_sezero.tar.gz
+RANLIB = x86_64-w64-mingw32-ar -s
+CXX = x86_64-w64-mingw32-g++
+

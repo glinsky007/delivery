@@ -1,0 +1,52 @@
+#To run, try, e.g. a 2D slice
+
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo Sty1minicube.ep=1965.BE.su,MLwavelet.MOST_LIKELY.su,10 ep,cdp trends.txt -MT -b 1.5,1 -q -f .7
+
+# See 2D images from pnm files, e.g. 
+xv -e 4 inversion_image.vp.pnm
+
+
+# 3D case
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo Sty1minicube.BE.su,MLwavelet.MOST_LIKELY.su,10 ep,cdp trends.txt -MT -b 1.5,.3 -q -F -f .57
+
+# to view (trip -an SU program -shows a binary cube [of floats] in an openGL "fence" viewer)
+# .bin files are big-endian. swapbytes may be necessary...
+cat inversion_image.rho.bin | swapbytes | trip sc=1 n1=101 n2=81 n3=81
+
+
+# Drawing graphs from scatterplots. Plot command below
+# requires plotutils "graph" program, awk & posix-like environment (e.g. cygwin on 'doze?)
+# Run on single trace with -S:
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo Sty1minicube.ep=1965.cdp=12475.BE.su,MLwavelet.MOST_LIKELY.su,10 ep,cdp trends.txt -b 1,1 -F -f 0.57 -S
+
+# then plot. E.g. (vp versus rho)
+awk '/#/{print}$1!~/#/{print $1,$3}' priorSamples3col.0.txt.Zcontours.txt priorSamples3col.0.txt mhat3col.1.txt mhat3col.0.txt | graph -TX -X 'vp(m/s)' -Y 'rho(gm/cc)' -
+
+
+
+
+
+
+----------------------------------------------------------------------------------
+Sundry notes on data preparation
+
+
+Original cube of data is from stybarrow data, centered on well Stybarrow1
+"mark" header word has been set at approximate "pick" sample, tracking a major event,
+from a delivery model major horizon pick.
+
+# (Something like)
+cat horizons_0001.su | suwind key=ep min=1925 max=2005 | suwind key=cdp min=12435 max=12515 itmin=0 itmax=0 |\
+ sustrip | b2a n1=1 | awk '{print  int(($1-2100)/0.3+0.5)}' | a2b n1=1 > ! Sty1minicube_hor0.bin
+
+cat Sty1minicube.BE.su | suswapbytes | sushw key=mark infile=Sty1minicube_hor0.bin | suswapbytes format=1 > junk.su
+mv junk.su Sty1minicube.BE.su
+
+
+Trends are set from rock physics models in delivery inversion,
+0=shale
+1=brine sand (absorbs some NG effects)
+2=oil-sand  ("")
+
+Depth trends are neglected: for shale, e.g. Bz = 2.633 (ft/s)/ft, so
+over 0.3 secs (two-way), DZ~3000*0.15 = 450m and logs drift by maybe only 10%

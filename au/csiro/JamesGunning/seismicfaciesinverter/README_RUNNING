@@ -1,0 +1,58 @@
+# Running these codes involves a System.loadLibrary() call to access the JNI
+# library for solving the MRF labelling problem. For maximum portability, things are
+# coded so the user must locate this library by setting the system variable
+# java.library.path to exactly the right directory for the OS and JVM in use.
+# there are supplied version for various OS's as follows:
+
+# OS                  directory
+#------------------------------------------------------------------------------------------------
+# Linux 16 bit        NativeCodes/lib/Linux-i686-unknown
+# Linux 64 bit        NativeCodes/lib/Linux-x86_64-unknown
+# mac OSX             NativeCodes/lib/Darwin-i386-unknown (should be a "universal" OSX library)
+# windows 32 bit      NativeCodes/lib/mingw/  or NativeCodes/lib/win32-Xcompile
+# windows 64 bit      NativeCodes/lib/mingw64/  or NativeCodes/lib/win64-Xcompile
+
+For the windows builds , "X-compile" means it's been cross compiled (using the
+gcc suites) from linux, but mingw[64] means compiled from mingw installs
+on windows. Both work OK in my tests.
+
+# My setup is such that the directory in question is located by the environment variable $CSIRO_OSTYPE
+# i.e. will be NativeCodes/lib/${CSIRO_OSTYPE}
+
+# Further, it's helpful to set $CLASSPATH to include (wrt this directory)
+# CLASSPATH = /../../../../jars/SeismicFaciesInverter.jar;../../../../jars/colt.jar
+# jars is at the top level of this distribution
+# To run directly from jars, perhaps:
+
+java -cp ../../../../jars/SeismicFaciesInverter.jar:../../../../jars/colt.jar -Djava.library.path=./NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.MRFLibTester
+
+# I assume you'll set CLASSPATH as above.
+
+# (1) First test: see what your install says on this simple test (i.e. can I get the classpath and JNI paths right...)
+java -Djava.library.path=./NativeCodes/lib/Linux-i686-unknown au.csiro.JamesGunning.seismicfaciesinverter.MRFLibTester
+
+OS: linux
+OSarchitecture: i386
+JVM model: 32
+Found native MRF library = true
+
+# (2) Once that goes, see if you can see the inverter self docs
+java -Djava.library.path=./NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo -h
+
+Usage: java au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo stack1.su,wavelet1.su,theta1:stack2.su,wavelet2.su,theta2:.. header_word_x,header_word_y facies_trend_file.txt  [-h -b -f -Z -F -MT -v -q -P -S -H]
+    -h show help
+    -v for version
+    -b beta_xy,beta_z to change MRF parameters (default 1.5,0)
+    -f weight to set facies_0 weight in initial hybrid prior (default 0.7)
+    -Z for Zoeppritz
+    -F for Fatti
+    -H do hybrid inversion pass only (no MRF optimization)
+    -E to do approximate EM at traces (wrapped around non-linear inversion) before outer MRF step
+    -MT to use multithreading
+    -q for quiet running
+    -P to compute initial-sweep facies probabilities for external use
+    -S to dump scatterplots etc (*very* noisy: use only on single trace data!)
+
+
+# (3) If above works, you're underway. See the subdirectories of Tests for examples
+

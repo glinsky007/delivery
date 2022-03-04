@@ -1,0 +1,5 @@
+# See the main README, and also README_RUNNING to get CLASSPATH right. 
+# On windows, runs will be stuff like
+java -Djava.library.path=../../NativeCodes/lib/win32-Xcompile ...yadayada....
+
+

@@ -1,0 +1,4 @@
+# Example of successful run on windows in a cmd terminal,
+# Set your environment path so in knows where java is!
+ 
+java -cp '../../../../../../jars/SeismicFaciesInverter.jar;../../../../../../jars/colt.jar' -Djava.library.path=../../NativeCodes/lib/win32-Xcompile au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo seismic_near_il2199.2.5-3s.BE.su,wavelet_near.BE.su,10 ep,cdp trends.txt  -F -H

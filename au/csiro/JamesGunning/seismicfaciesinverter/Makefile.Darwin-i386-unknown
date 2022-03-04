@@ -1,0 +1,11 @@
+# Plat-dependent things...
+CFLAGS_UNIVERSAL= -arch i386 -arch x86_64 -arch ppc -DUSE_64_BIT_PTR_CAST
+#CFLAGS_UNIVERSAL=
+M32= 
+# preferred...
+CSHAREDLIBFLAG =  -dynamiclib -framework JavaVM 
+#CSHAREDLIBFLAG =  -bundle -framework JavaVM 
+INCLUDEPATH = -I/System/Library/Frameworks/JavaVM.framework/Headers
+RANLIB = ranlib
+DYLIBSUFFIX = jnilib
+PIC = -fPIC

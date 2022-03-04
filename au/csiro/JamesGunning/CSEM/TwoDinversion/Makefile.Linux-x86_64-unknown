@@ -1,0 +1,6 @@
+ # Plat-dependent things...
+CSHAREDLIBFLAG = -shared -fPIC 
+COPTIONS = -ffast-math -O3
+INCLUDEPATH = -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/linux
+JNILIBSUFFIX = so
+RANLIB = ranlib

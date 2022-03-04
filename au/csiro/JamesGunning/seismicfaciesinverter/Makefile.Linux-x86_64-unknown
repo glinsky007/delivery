@@ -1,0 +1,9 @@
+ # Platform-dependent stuff for linux x86-64
+CFLAGS_UNIVERSAL=
+M32=
+CSHAREDLIBFLAG = -shared -fPIC
+INCLUDEPATH = -I$(JAVA_HOME)/include -I$(JAVA_HOME)/include/linux
+RANLIB = ranlib
+DYLIBSUFFIX = so
+PIC = -fPIC
+

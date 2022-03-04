@@ -1,0 +1,1 @@
+rm inversion_image*.bin inversion_image*.pnm mhat3col* priorSamples3col*.txt

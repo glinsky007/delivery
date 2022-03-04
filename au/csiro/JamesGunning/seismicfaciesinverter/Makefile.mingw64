@@ -1,0 +1,13 @@
+# Specifics for building *within* the mingw environment, using a *stock*
+# mingw compiler suite and sun jdk
+
+# Define this in the user's environment
+#JAVA_HOME = /cygdrive/c/Java/jdk1.6.0_23
+CSHAREDLIBFLAG = -shared 
+INCLUDEPATH = -I${JAVA_HOME}/include -I$(JAVA_HOME)/include/win32 -I$(JAVA_HOME)/include/linux
+# these MINGW_OPTS necessary to keep sane function names in the dll (see the JNI-MinGW-DLL FAQ)
+MINGW_OPTS = -D_JNI_IMPLEMENTATION_ -Wl,--kill-at
+DYLIBSUFFIX = dll
+RANLIB = ranlib
+CXX = g++
+

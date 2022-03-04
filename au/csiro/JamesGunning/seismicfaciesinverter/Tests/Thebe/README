@@ -1,0 +1,4 @@
+# Typical run with CLASSPATH including 
+# ../../../../../..:../../../../../../jars/colt.jar
+
+java -Djava.library.path=../../NativeCodes/lib/${CSIRO_OSTYPE} au.csiro.JamesGunning.seismicfaciesinverter.SeismicFaciesInverterDemo seismic_near_il2199.2.5-3s.BE.su,wavelet_near.BE.su,10 ep,cdp trends.txt  -b 2,1 -f .8 -F
