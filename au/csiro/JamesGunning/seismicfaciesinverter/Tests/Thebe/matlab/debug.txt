@@ -1,0 +1,19 @@
+# scilab commands to check accuracy of CG matrix solver
+mbar=fscanfMat('mbar.txt');
+y=fscanfMat('y.txt');
+Nm=size(mbar,1);
+Nd=size(y,1);
+Cpinv=fscanfMat('Cpinv.txt');
+W=fscanfMat('W.txt');
+J=fscanfMat('J.txt');
+[Lt]=chol(Cpinv);
+v= fscanfMat('v.txt');
+Av= fscanfMat('Av.txt');
+Av2= fscanfMat('Av2.txt');
+
+
+# outputs...
+fprintfMat('tmp.txt',v,'%15.10f')
+
+
+

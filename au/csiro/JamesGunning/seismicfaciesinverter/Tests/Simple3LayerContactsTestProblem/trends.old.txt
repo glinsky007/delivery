@@ -1,0 +1,9 @@
+# 0=shale
+# 1=gas-sand (with a bit of NG)
+# 2=brine-sand (with a bit of NG)
+# 3=oil-sand (with a bit of NG)
+#Ap Bp sigp   As    Bs   sigs  Arho      Brho       sigrho
+2480 0 90     -429 .6057 36    1.52   0.00031     .05
+2384 0 140    883 0.1516 74    1.545  0.0001855   .06
+2700 0 100    109 0.4    65    1.88   0.000106    .04
+

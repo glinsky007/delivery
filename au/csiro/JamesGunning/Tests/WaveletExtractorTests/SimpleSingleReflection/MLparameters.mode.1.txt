@@ -1,0 +1,20 @@
+List of parameters and deviations. ( Wavelet coarse dt= 0.0143835 f1= -0.0431504 )
+property                                      prior-mean ML-value   sigma_post   (<post>-<prior>)/sigma_prior  
+wavelet_coeff_0                                  0.00000 -0.0200708   0.00728462                     -0.0415865
+wavelet_coeff_1                                  0.00000  -0.275114   0.00860387                      -0.570032
+wavelet_coeff_2                                  0.00000  -0.201802    0.0122939                      -0.418130
+wavelet_coeff_3                                  0.00000   0.988089   0.00709961                        2.04731
+wavelet_coeff_4                                  0.00000  -0.208679    0.0119157                      -0.432380
+wavelet_coeff_5                                  0.00000  -0.266050   0.00854566                      -0.551252
+wavelet_coeff_6                                  0.00000 -0.0165690   0.00728623                     -0.0343307
+time_to_depth_knot_0_well_0                    0.0811800  0.0811800   0.00998730                   -2.27037e-07
+time_to_depth_knot_1_well_0                      1.07118    1.07118   0.00894438                    2.69102e-06
+time_to_depth_knot_2_well_0                      1.16118    1.16118   0.00821025                    1.22702e-05
+time_to_depth_knot_3_well_0                      1.25118    1.25118   0.00817402                    6.26927e-05
+time_to_depth_knot_4_well_0                      1.34118    1.34118   0.00801711                    0.000317303
+time_to_depth_knot_5_well_0                      1.43118    1.43120  0.000116976                     0.00160153
+time_to_depth_knot_6_well_0                      1.53118    1.53118   0.00828309                    0.000110406
+time_to_depth_knot_7_well_0                      1.63118    1.63118   0.00842625                    1.87788e-05
+time_to_depth_knot_8_well_0                      1.73118    1.73118   0.00909229                    3.55456e-06
+time_to_depth_knot_9_well_0                      2.73118    2.73118   0.00998755                   -2.25041e-07
+noise_stack_0                                          - 0.000652329  7.16865e-05                              -

@@ -1,0 +1,10 @@
+# 0=shale
+# 1=brine-sand (with a bit of NG)
+# 2=oil-sand (with a bit of NG)
+#Ap Bp sigp   As    Bs   sigs  Arho      Brho       sigrho [ordering]
+3101 0 140  -611. 0.7068 70    1.84781   0.0001837  0.0356   0
+3008 0 76   -762  0.7843 114   1.818     0.0001424  0.027    1
+2870 0 90    463  0.398  124   1.875     0.000121   0.03     1
+
+
+	 

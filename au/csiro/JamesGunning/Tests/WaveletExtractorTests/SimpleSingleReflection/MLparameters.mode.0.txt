@@ -1,0 +1,22 @@
+List of parameters and deviations. ( Wavelet coarse dt= 0.0143835 f1= -0.0575338 )
+property                                      prior-mean ML-value   sigma_post   (<post>-<prior>)/sigma_prior  
+wavelet_coeff_0                                  0.00000 -0.00119699   0.00735067                    -0.00248016
+wavelet_coeff_1                                  0.00000 -0.0209861   0.00718443                     -0.0434830
+wavelet_coeff_2                                  0.00000  -0.274723   0.00858240                      -0.569223
+wavelet_coeff_3                                  0.00000  -0.201831    0.0122749                      -0.418191
+wavelet_coeff_4                                  0.00000   0.988469   0.00714786                        2.04810
+wavelet_coeff_5                                  0.00000  -0.209579    0.0118839                      -0.434246
+wavelet_coeff_6                                  0.00000  -0.264970   0.00851760                      -0.549015
+wavelet_coeff_7                                  0.00000 -0.0181291   0.00718478                     -0.0375633
+wavelet_coeff_8                                  0.00000 0.00169233   0.00734936                     0.00350648
+time_to_depth_knot_0_well_0                    0.0811800  0.0811800   0.00998730                   -1.86013e-07
+time_to_depth_knot_1_well_0                      1.07118    1.07118   0.00894438                    3.49407e-06
+time_to_depth_knot_2_well_0                      1.16118    1.16118   0.00821025                    1.56661e-05
+time_to_depth_knot_3_well_0                      1.25118    1.25118   0.00817404                    7.97267e-05
+time_to_depth_knot_4_well_0                      1.34118    1.34118   0.00801722                    0.000403230
+time_to_depth_knot_5_well_0                      1.43118    1.43120  0.000116497                     0.00203520
+time_to_depth_knot_6_well_0                      1.53118    1.53118   0.00828307                    0.000185168
+time_to_depth_knot_7_well_0                      1.63118    1.63118   0.00842612                    3.16877e-05
+time_to_depth_knot_8_well_0                      1.73118    1.73118   0.00909227                    6.13611e-06
+time_to_depth_knot_9_well_0                      2.73118    2.73118   0.00998755                   -2.15055e-07
+noise_stack_0                                          - 0.000657674  7.22080e-05                              -

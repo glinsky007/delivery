@@ -1,0 +1,15 @@
+List of parameters and deviations. ( Wavelet coarse dt= 0.00661688 f1= -0.0264675 )
+property                                      prior-mean ML-value   sigma_post   (<post>-<prior>)/sigma_prior  
+wavelet_coeff_0                                  0.00000    34.1548      132.164                      0.0117989
+wavelet_coeff_1                                  0.00000   -68.9553      138.950                     -0.0238209
+wavelet_coeff_2                                  0.00000    185.253      142.225                      0.0639967
+wavelet_coeff_3                                  0.00000    301.659      146.870                       0.104210
+wavelet_coeff_4                                  0.00000   -1089.19      140.172                      -0.376267
+wavelet_coeff_5                                  0.00000    574.474      153.751                       0.198455
+wavelet_coeff_6                                  0.00000    105.445      148.707                      0.0364263
+wavelet_coeff_7                                  0.00000    12.8955      141.059                     0.00445481
+wavelet_coeff_8                                  0.00000    65.5475      131.483                      0.0226437
+time_to_depth_knot_12_well_0                     1.81880    1.81506  0.000823356                      -0.934362
+t_shift_BonnieHouse_0_3sec.su                    0.00000 -0.00555964  0.000279647                      -0.555964
+t_shift_BonnieHut_0_3sec.su                      0.00000 -0.00217101  0.000317098                      -0.217101
+noise_stack_0                                          -    66.1418      3.63679                              -
