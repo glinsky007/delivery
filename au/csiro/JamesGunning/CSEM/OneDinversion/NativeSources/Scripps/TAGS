@@ -1,0 +1,227 @@
+
+CallDipole1D.f90,297
+    subroutine init_defaults 221,7254
+    subroutine  get_time_offset(242,8036
+      subroutine readrunfile_dipole1d 291,9587
+    subroutine initialize_outputfile604,20660
+    subroutine initialize_deriv_outputfile668,22382
+    subroutine parseCode(731,24190
+    subroutine Lower(808,26681
+
+CSEM1D.f90,649
+    subroutine readData(491,19297
+    subroutine apply1Dreciprocity(1030,40908
+    subroutine getDataCode(1200,46858
+    subroutine readModel(1353,51453
+    subroutine setup1Dlayers1575,59313
+    subroutine computeFwd(1651,61861
+    subroutine computeFwd_CSEM(1743,64866
+    subroutine computeCSEM_OPRA(2219,84118
+    subroutine computeFwd_MT(2572,98082
+    subroutine MT1D(2712,102452
+    subroutine writeResponse(2823,106258
+    subroutine constructPenaltyMat(2952,110138
+    integer function countPenaltyTerms(3079,114226
+      subroutine svd(3125,115258
+subroutine parseFields(3387,122041
+    subroutine deallocateFwd3438,123593
+
+Dipole1DExtModules.f90,47
+    subroutine init_defaults_Dipole1D 89,3328
+
+Dipole1D.f90,2618
+    subroutine init_defaults_Dipole1D 368,18497
+    subroutine comp_dipole1d388,19543
+    subroutine comp_spatial(501,22482
+    subroutine comp_kx(575,24620
+    subroutine comp_kx_x(619,25825
+    subroutine comp_kx_y(727,28523
+    subroutine comp_kx_z(834,31226
+    subroutine comp_hed_fht942,33872
+    subroutine comp_ved_fht1093,38572
+    subroutine rotate_fields(1195,41580
+    subroutine allocate_dipole1d 1223,42317
+    subroutine initialize_dipole1d1279,44385
+    subroutine deallocate_dipole1d1475,49750
+    subroutine setupsite(1538,51886
+    subroutine ex_hed_x_kx(1642,55504
+    subroutine ey_hed_x_kx(1660,56053
+    subroutine jz_hed_x_kx(1678,56590
+    subroutine bx_hed_x_kx(1697,57244
+    subroutine by_hed_x_kx(1715,57758
+    subroutine bz_hed_x_kx(1733,58273
+    subroutine ex_hed_y_kx(1751,58791
+    subroutine ey_hed_y_kx(1769,59327
+    subroutine jz_hed_y_kx(1787,59875
+    subroutine bx_hed_y_kx(1806,60507
+    subroutine by_hed_y_kx(1824,61026
+    subroutine bz_hed_y_kx(1842,61537
+    subroutine ex_ved_kx(1860,62054
+    subroutine ey_ved_kx(1878,62577
+    subroutine jz_ved_kx(1896,63099
+    subroutine bx_ved_kx(1914,63673
+    subroutine by_ved_kx(1932,64183
+    subroutine bz_ved_kx(1950,64693
+    subroutine ex_ved_j1(1968,65198
+    subroutine dexdsig_ved_j1(1986,65707
+    subroutine bx_ved_j1(2003,66198
+    subroutine dbxdsig_ved_j1(2021,66701
+    subroutine jz_ved_j0(2038,67194
+    subroutine djzdsig_ved_j0(2056,67740
+    subroutine ex_hed_j0(2074,68337
+    subroutine dexdsig_hed_j0(2092,68844
+    subroutine ex_hed_j1(2109,69347
+    subroutine dexdsig_hed_j1(2127,69871
+    subroutine ey_hed_j0(2144,70391
+    subroutine deydsig_hed_j0(2162,70969
+    subroutine ey_hed_j1(2182,71677
+    subroutine deydsig_hed_j1(2200,72230
+    subroutine jz_hed_j1(2218,72876
+    subroutine djzdsig_hed_j1(2236,73426
+    subroutine bx_hed_j0(2254,74040
+    subroutine dbxdsig_hed_j0(2272,74571
+    subroutine bx_hed_j1(2289,75090
+    subroutine dbxdsig_hed_j1(2308,75615
+    subroutine by_hed_j0(2325,76117
+    subroutine dbydsig_hed_j0(2343,76616
+    subroutine by_hed_j1(2360,77108
+    subroutine dbydsig_hed_j1(2378,77624
+    subroutine bz_hed_j1(2395,78115
+    subroutine dbzdsig_hed_j1(2413,78617
+    subroutine hed_coef_nlayer(2430,79106
+    subroutine hed_pot_nlayer(3003,101880
+    subroutine ved_coef_nlayer(3204,108646
+    subroutine ved_pot_nlayer(3537,121665
+    subroutine PreComputePotCoeffs3686,126339
+     subroutine spline_i1d(4075,140052
+      subroutine splint_hed(4163,142525
+    subroutine splint_ved(4264,146424
+
+Dipole1D_ptrs.f90,2618
+    subroutine init_defaults_Dipole1D 371,18715
+    subroutine comp_dipole1d391,19761
+    subroutine comp_spatial(504,22700
+    subroutine comp_kx(578,24838
+    subroutine comp_kx_x(622,26043
+    subroutine comp_kx_y(730,28741
+    subroutine comp_kx_z(837,31444
+    subroutine comp_hed_fht945,34090
+    subroutine comp_ved_fht1096,38790
+    subroutine rotate_fields(1198,41798
+    subroutine allocate_dipole1d 1226,42535
+    subroutine initialize_dipole1d1282,44603
+    subroutine deallocate_dipole1d1478,49968
+    subroutine setupsite(1541,52104
+    subroutine ex_hed_x_kx(1645,55722
+    subroutine ey_hed_x_kx(1663,56271
+    subroutine jz_hed_x_kx(1681,56808
+    subroutine bx_hed_x_kx(1700,57462
+    subroutine by_hed_x_kx(1718,57976
+    subroutine bz_hed_x_kx(1736,58491
+    subroutine ex_hed_y_kx(1754,59009
+    subroutine ey_hed_y_kx(1772,59545
+    subroutine jz_hed_y_kx(1790,60093
+    subroutine bx_hed_y_kx(1809,60725
+    subroutine by_hed_y_kx(1827,61244
+    subroutine bz_hed_y_kx(1845,61755
+    subroutine ex_ved_kx(1863,62272
+    subroutine ey_ved_kx(1881,62795
+    subroutine jz_ved_kx(1899,63317
+    subroutine bx_ved_kx(1917,63891
+    subroutine by_ved_kx(1935,64401
+    subroutine bz_ved_kx(1953,64911
+    subroutine ex_ved_j1(1971,65416
+    subroutine dexdsig_ved_j1(1989,65925
+    subroutine bx_ved_j1(2006,66416
+    subroutine dbxdsig_ved_j1(2024,66919
+    subroutine jz_ved_j0(2041,67412
+    subroutine djzdsig_ved_j0(2059,67958
+    subroutine ex_hed_j0(2077,68555
+    subroutine dexdsig_hed_j0(2095,69062
+    subroutine ex_hed_j1(2112,69565
+    subroutine dexdsig_hed_j1(2130,70089
+    subroutine ey_hed_j0(2147,70609
+    subroutine deydsig_hed_j0(2165,71187
+    subroutine ey_hed_j1(2185,71895
+    subroutine deydsig_hed_j1(2203,72448
+    subroutine jz_hed_j1(2221,73094
+    subroutine djzdsig_hed_j1(2239,73644
+    subroutine bx_hed_j0(2257,74258
+    subroutine dbxdsig_hed_j0(2275,74789
+    subroutine bx_hed_j1(2292,75308
+    subroutine dbxdsig_hed_j1(2311,75833
+    subroutine by_hed_j0(2328,76335
+    subroutine dbydsig_hed_j0(2346,76834
+    subroutine by_hed_j1(2363,77326
+    subroutine dbydsig_hed_j1(2381,77842
+    subroutine bz_hed_j1(2398,78333
+    subroutine dbzdsig_hed_j1(2416,78835
+    subroutine hed_coef_nlayer(2433,79324
+    subroutine hed_pot_nlayer(3006,102098
+    subroutine ved_coef_nlayer(3207,108864
+    subroutine ved_pot_nlayer(3540,121883
+    subroutine PreComputePotCoeffs3689,126557
+     subroutine spline_i1d(4078,140270
+      subroutine splint_hed(4166,142743
+    subroutine splint_ved(4267,146642
+
+FilterModules.f90,154
+    subroutine init_HankelFilters56,2086
+   subroutine init_Kong63,2205
+    subroutine init_Key383,35046
+    subroutine init_SinCosFilters1129,111808
+
+JavaInterface.f90,438
+subroutine set_dipole_mod_pointers(6,116
+subroutine computeFwdWrapper(21,514
+subroutine set_csem1d_mod_pointers(37,1044
+subroutine do_eb_field_allocs(195,5669
+subroutine do_jacobian_allocs(229,6448
+subroutine free_jacobian_allocs(252,7062
+subroutine set_occam_mod_pointers(262,7236
+subroutine set_defaults_dipole1D(285,7766
+subroutine set_dm_wj_pointer(292,7885
+subroutine set_dm_pointer(306,8134
+subroutine parseLine(327,8663
+
+JavaModules.f90,81
+    subroutine Lower(267,13305
+    subroutine init_defaults_Dipole1D 442,20205
+
+Occam.f90,1016
+    subroutine openOccamLogFile(365,23522
+    subroutine intializeOccam380,23980
+    subroutine  get_time_offset(394,24656
+    subroutine readIteration 439,26098
+    subroutine writeIteration 656,33318
+    subroutine parseCode(753,37432
+    subroutine parseLine(830,40042
+    subroutine Lower(892,41858
+    subroutine filerr(911,42435
+    subroutine datime(942,43366
+    subroutine getOccamCommandLineArguments(975,44691
+    subroutine intializeOccamParamLimits1048,47749
+    subroutine allocatenParamArrays1058,48071
+    subroutine allocateNdArrays1097,49309
+    subroutine allocateAssocArrays1115,49870
+    subroutine deallocateOccam1134,50544
+    subroutine compOccamIteration(1156,51340
+    subroutine scanmu(1428,63638
+    subroutine makjtj(1559,68286
+    subroutine makptp(1625,70574
+    subroutine deltdel(1684,72547
+    subroutine minbrk(1787,75926
+     subroutine cholsl(2235,91312
+    subroutine cholin(2297,93453
+    subroutine trmult(2414,97812
+    subroutine atamul(2454,99177
+
+OccamModules.f90,82
+    subroutine ModelLimits_Init80,3436
+    subroutine  get_time_offset(106,4099
+
+RunOccam.f90,0
+
+OccamExtModules.f90,0
+
+CSEM1DExtModules.f90,0
