@@ -1,0 +1,90 @@
+
+CanvasPlotter.java,2418
+public class CanvasPlotter 62,2177
+  public CanvasPlotter(CanvasPlotter.CanvasPlotter99,3482
+  public CanvasPlotter(CanvasPlotter.CanvasPlotter107,3632
+  public void enableSystemQuit(CanvasPlotter.enableSystemQuit116,3853
+  public static void main(CanvasPlotter.main125,3974
+  public void run(CanvasPlotter.run173,5172
+  public void runDisplayAsEPS(CanvasPlotter.runDisplayAsEPS188,5461
+  void computeCanvasSizes(CanvasPlotter.computeCanvasSizes199,5728
+ public void paint(CanvasPlotter.paint240,6766
+  private void paintContent(CanvasPlotter.paintContent265,7243
+  public void keyTyped(CanvasPlotter.keyTyped306,8153
+  public void dumpEps(CanvasPlotter.dumpEps324,8532
+  public void dumpEps(CanvasPlotter.dumpEps331,8666
+  public void keyReleased(CanvasPlotter.keyReleased358,9302
+  public void keyPressed(CanvasPlotter.keyPressed359,9343
+  public static class TwoDPlotGroupCanvasPlotter.TwoDPlotGroup377,9888
+	public TwoDPlotGroup(CanvasPlotter.TwoDPlotGroup.TwoDPlotGroup384,10055
+	void paintContent(CanvasPlotter.TwoDPlotGroup.paintContent390,10131
+  public static class GraphGroupCanvasPlotter.GraphGroup417,10759
+	public GraphGroup(CanvasPlotter.GraphGroup.GraphGroup452,11712
+	public void setTickNumbersEngStyle(CanvasPlotter.GraphGroup.setTickNumbersEngStyle463,11987
+	void updateTicksBracket(CanvasPlotter.GraphGroup.updateTicksBracket471,12250
+	public void clearRanges(CanvasPlotter.GraphGroup.clearRanges520,13196
+	public void setYRange(CanvasPlotter.GraphGroup.setYRange525,13253
+	public void computeRanges(CanvasPlotter.GraphGroup.computeRanges532,13367
+	void paintContent(CanvasPlotter.GraphGroup.paintContent563,13893
+  public interface TwoDPlotTypeCanvasPlotter.TwoDPlotType822,20755
+  public static class TwoDPlot CanvasPlotter.TwoDPlot827,20866
+	public void paintContent(CanvasPlotter.TwoDPlot.paintContent847,21288
+	void paintSymbol(CanvasPlotter.TwoDPlot.paintSymbol975,24031
+	void paintErrorSymbol(CanvasPlotter.TwoDPlot.paintErrorSymbol1017,24765
+  public static class TwoDShapePlot CanvasPlotter.TwoDShapePlot1033,25161
+	public void paintContent(CanvasPlotter.TwoDShapePlot.paintContent1051,25639
+	private Color blendColor(CanvasPlotter.TwoDShapePlot.blendColor1143,27866
+	public void setColorScheme(CanvasPlotter.TwoDShapePlot.setColorScheme1157,28195
+	public void normalize(CanvasPlotter.TwoDShapePlot.normalize1164,28366
+
+DataPlotter.java,984
+public class DataPlotter CanvasPlotter.DataPlotter56,2068
+  public DataPlotter(DataPlotter.DataPlotter99,3351
+  public static void main(DataPlotter.main111,3767
+  void run(DataPlotter.run275,9796
+ void determineColumns(DataPlotter.determineColumns293,9998
+  void plotHistograms(DataPlotter.plotHistograms320,10571
+  void plotHistogramsJava(DataPlotter.plotHistogramsJava333,10727
+  void plotBlockXimageJava(DataPlotter.plotBlockXimageJava485,14729
+  void plotHistogramsPlotutils(DataPlotter.plotHistogramsPlotutils651,18362
+ void plotScatterPlots(DataPlotter.plotScatterPlots783,21962
+  void plotScatterPlotsJava(DataPlotter.plotScatterPlotsJava795,22122
+ void plotScatterPlotsPlotutils(DataPlotter.plotScatterPlotsPlotutils908,25029
+  void callExternalPlot(DataPlotter.callExternalPlot1007,27227
+  void readQuantiles(DataPlotter.readQuantiles1052,28169
+  void readData(DataPlotter.readData1130,29826
+  public int compare(DataPlotter.compare1227,31724
+
+TickMarks.java,408
+public class TickMarksDataPlotter.TickMarks44,1736
+  public TickMarks(TickMarks.TickMarks81,2919
+  public double getTickSpacing(TickMarks.getTickSpacing105,3786
+  public int getTickType(TickMarks.getTickType160,5177
+  public double getRange(TickMarks.getRange168,5278
+  public int getMinTickCount(TickMarks.getMinTickCount175,5364
+  public int getMaxTickCount(TickMarks.getMaxTickCount182,5463
+
+ZoomableCanvas.java,1453
+public class ZoomableCanvas 60,2071
+  public ZoomableCanvas(ZoomableCanvas.ZoomableCanvas85,2863
+  public static void main(ZoomableCanvas.main106,3444
+  public void display(ZoomableCanvas.display117,3762
+  public void display(ZoomableCanvas.display122,3829
+  private void setGraphTitle(ZoomableCanvas.setGraphTitle155,4579
+  public void paint(ZoomableCanvas.paint160,4655
+  private void paintContent(ZoomableCanvas.paintContent182,5035
+  public void mousePressed(ZoomableCanvas.mousePressed198,5441
+  public void mouseDragged(ZoomableCanvas.mouseDragged209,5732
+  public void mouseReleased(ZoomableCanvas.mouseReleased220,5954
+  private void updateSize(ZoomableCanvas.updateSize267,7111
+  public void paintZoomBox(ZoomableCanvas.paintZoomBox278,7464
+  private void updateLabel(ZoomableCanvas.updateLabel296,7961
+  private void updateDrawableRect(ZoomableCanvas.updateDrawableRect310,8195
+  public void mouseMoved(ZoomableCanvas.mouseMoved358,9217
+  public void mouseClicked(ZoomableCanvas.mouseClicked361,9317
+  public void mouseExited(ZoomableCanvas.mouseExited362,9360
+  public void mouseEntered(ZoomableCanvas.mouseEntered363,9402
+  public void componentResized(ZoomableCanvas.componentResized366,9470
+  public void componentHidden(ZoomableCanvas.componentHidden378,9749
+  public void componentMoved(ZoomableCanvas.componentMoved379,9800
+  public void componentShown(ZoomableCanvas.componentShown380,9850

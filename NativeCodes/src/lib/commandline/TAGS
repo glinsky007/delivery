@@ -1,0 +1,58 @@
+
+commandline.c,1736
+#define AN_OPTION(AN_OPTION11,167
+#define A_SHORT_OPTION(A_SHORT_OPTION12,257
+#define A_SHORT_OPTION_LIST(A_SHORT_OPTION_LIST13,326
+#define MORE_OPTIONS(MORE_OPTIONS14,375
+static  CLOption   helpOption = helpOption19,525
+clInit( CLContext* context, CLOption options[], char* argsDesc, char* extraHelp )clInit93,3040
+clDone( CLContext* context )clDone108,3362
+clParse( CLContext* context, int argc, char* argv[] )clParse120,3475
+clPrintUsage( CLContext* context )clPrintUsage156,4111
+clPrintExtraHelpUsage( CLContext* context )clPrintExtraHelpUsage169,4258
+contextAllocate( CLContext* context, int argc )contextAllocate200,4683
+contextDispose( CLContext* context )contextDispose212,4899
+contextAppendArg( CLContext* context, char* arg )contextAppendArg230,5287
+contextGetShortOption( CLContext* context, char name )contextGetShortOption243,5533
+contextGetLongOption( CLContext* context, char* name )contextGetLongOption266,5957
+printUsage( CLContext* context )printUsage308,6659
+printOptions( CLContext* context )printOptions347,7434
+printOption( CLOption* option )printOption377,7962
+printExtraHelp( CLContext* context )printExtraHelp428,9036
+parseArgs( CLContext* context, int argc, char* argv[] )parseArgs458,9467
+parseArg( CLContext* context, int argc, char* argv[], int* i )parseArg484,9822
+parseOption( CLContext* context, int argc, char* argv[], int* i )parseOption508,10298
+parseShortOption( CLContext* context, int argc, char* argv[], int* i )parseShortOption531,10805
+parseLongOption( CLContext* context, int argc, char* argv[], int* i )parseLongOption595,12657
+parseOptionArgs(    CLContext*  context,parseOptionArgs634,13495
+pathBasename( char* path )pathBasename739,16036
+
+commandline.h,1246
+#define GEOSTATS_COMMANDLINE_HGEOSTATS_COMMANDLINE_H3,32
+#define CL_MAX_ARGS CL_MAX_ARGS40,978
+#define CL_INT_ARG CL_INT_ARG47,1084
+#define CL_FLOAT_ARG CL_FLOAT_ARG48,1114
+#define CL_STRING_ARG CL_STRING_ARG49,1144
+#define CL_HELP_OPTION CL_HELP_OPTION59,1432
+#define CL_END_OPTIONS CL_END_OPTIONS68,1664
+struct CLArgStructCLArgStruct91,2382
+    int     type;type93,2403
+    void*   address;address94,2421
+    char*   name;name95,2442
+    char*   description;description96,2460
+typedef struct CLArgStruct  CLArg;CLArg99,2489
+struct CLOptionStructCLOptionStruct133,3757
+    char        shortName;shortName135,3781
+    char*       longName;longName136,3808
+    int         argCount;argCount137,3834
+    int*        address;address138,3860
+    char*       description;description139,3885
+    CLArg       args[CL_MAX_ARGS];args140,3914
+typedef struct CLOptionStruct  CLOption;CLOption143,3953
+struct CLContextStructCLContextStruct160,4442
+    int         argc;argc162,4467
+    char**      argv;argv163,4489
+    CLOption*   options;options164,4511
+    char*       argsDesc;argsDesc165,4536
+    char*       extraHelp;extraHelp166,4562
+typedef struct CLContextStruct  CLContext;CLContext169,4593

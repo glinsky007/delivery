@@ -1,0 +1,417 @@
+
+access.c,2863
+ #define THREADTHREAD56,2379
+ #define THREAD THREAD58,2401
+static THREAD int _skipPinch=0;_skipPinch62,2435
+int loadModel(char *fName, ECL *ecl, int transformToMap,loadModel69,2646
+int loadModelFromList(char *fName, ECL *ecl, int transformToMap,loadModelFromList176,6006
+int loadModelFromArraySansPinch(char *fName, ECL *ecl, int transformToMap,loadModelFromArraySansPinch229,7414
+int loadModelFromArray(char *fName, ECL *ecl, int transformToMap,loadModelFromArray241,7722
+    void freeLoadModelMem(int nKeys, size_t l, char **keys)freeLoadModelMem344,11024
+void freeModel( ECL *ecl)freeModel351,11303
+PROP *fetchProp(ECL *ecl, char *name)fetchProp376,12112
+GENERIC_POINTER fetchNamedRecord(ECL *ecl, char *name)fetchNamedRecord407,12935
+GENERIC_POINTER fetchAnyRecord( ECL *ecl, char *name, char *rtype)fetchAnyRecord435,14337
+GENERIC_POINTER fetchPropArray(ECL *ecl, char *name)fetchPropArray455,15000
+double ***fetchTraces(ECL *ecl, int skipVoids,fetchTraces483,15969
+double ***fetchLayerTraces(ECL *ecl, int eclLayerNumber, int skipVoids,fetchLayerTraces511,16860
+double **fetchTraceAreas(ECL *ecl, int nrl, int nrh, int ncl, int nch)fetchTraceAreas588,18950
+int getNX(ECL *ecl)getNX649,20634
+int getNY(ECL *ecl)getNY656,20881
+int getNZ(ECL *ecl)getNZ663,21128
+PROP *addProp(ECL *ecl, char *name, char ptype, addProp670,21375
+PROP *addPropGrid(ECL *ecl, char *name, char ptype)addPropGrid685,21864
+int freeProp(ECL *ecl, char *name)freeProp703,22461
+int deleteProp(ECL *ecl, char *name)deleteProp719,22944
+int **fetchActCol(ECL *ecl, int nrl, int nrh, int ncl, int nch)fetchActCol739,23596
+int ***fetchActnum(ECL *ecl, fetchActnum779,24610
+int **fetchActCoord(ECL *ecl, int nrl, int nrh, int ncl, int nch)fetchActCoord824,25766
+int ***fetchTopBot(ECL *ecl, fetchTopBot879,27068
+int ***fetchSegments(ECL *ecl, fetchSegments929,28238
+int **fetchSegCol(ECL *ecl, fetchSegCol981,29537
+double ****fetchTrace4(ECL *ecl, int skipVoids,fetchTrace41026,30547
+char contFlags(double *t1, double *t2)contFlags1094,32545
+int fetchKeyList(char *fName, char ***keyWordsP, char *commentString)fetchKeyList1107,32709
+int editKeyList (int nKeys, char ***keysP)editKeyList1232,36295
+void checkKeyWord(char *key, char *weirdOK, char *msg, int lmsg)checkKeyWord1278,37213
+int trace4ToCornerpoints(ECL *eclSrc, ECL *eclDest, int update, int skipVoids)trace4ToCornerpoints1297,37651
+int copyPropECL(ECL *eclDest, char *nameDest, ECL *eclSrc, char *nameSrc,copyPropECL1448,41745
+int assignArrayToProp(ECL *ecl, PROP *toProp, char *name,  assignArrayToProp1540,44024
+int copyArrayToProp(ECL *ecl, PROP *toProp, char *name,copyArrayToProp1624,46029
+int writeRecordList (FILE *f, ECL *ecl, int nKeys, char **keyList)writeRecordList1710,48109
+int squashZCorn(ECL *eclDest, ECL *eclSrc)squashZCorn1755,49024
+
+access.h,46
+#define _ecl_access_h__ecl_access_h_36,1912
+
+blockops.c,1980
+int topAct(ECL *ecl, int i, int j)topAct49,2328
+int botAct(ECL *ecl, int i, int j)botAct62,2703
+double zTopBlock(ECL *ecl, int i, int j, int ic, int jc, zTopBlock75,3057
+double zBotBlock(ECL *ecl, int i, int j, int ic, int jc, zBotBlock94,3651
+int zBarBlock(ECL *ecl, int skipVoids, zBarBlock111,4132
+void interpVert(double z, double *point, double *c)interpVert132,4783
+int applyPinch(ECL *ecl)applyPinch170,5718
+ PROP *prepareTraces(ECL *ecl, int forceCalc, int skipVoids)prepareTraces248,7585
+PROP *prepareTracesAndVolumes(ECL *ecl, int forceCalc, int skipVoids, int layerNumberForTraces)prepareTracesAndVolumes346,9907
+#define PRINT_TRIANGLES PRINT_TRIANGLES497,13578
+double midPointTraceCentredArea(ECL *ecl,double ***t, int** active, int i, int j)midPointTraceCentredArea499,13605
+#undef PRINT_TRIANGLES PRINT_TRIANGLES565,15639
+int getMidPoint(ECL *ecl,double ***t, int **active, int i,int j,double *x,double *y)getMidPoint570,15736
+ PROP *prepareActCoord(ECL *ecl, int forceCalc)prepareActCoord588,16229
+ PROP *prepareActCol(ECL *ecl, int forceCalc)prepareActCol671,18571
+int countActive(ECL *ecl)countActive737,20103
+int countActCol(ECL *ecl, int forceActCol)countActCol763,20717
+int countActCoord(ECL *ecl, int forceActCoord)countActCoord788,21320
+int rotateGridMap(ECL *ecl)rotateGridMap813,21929
+int rescaleGridMap (ECL *ecl)rescaleGridMap890,24011
+int rotateCoord(ECL *ecl, double ***jacP, double *det)rotateCoord968,25993
+int translateCoord(ECL *ecl)translateCoord1102,29853
+ PROP *prepareSegCol(ECL *ecl, int forceCalc)prepareSegCol1158,31119
+ PROP *prepareTrace4(ECL *ecl, int forceCalc, int skipVoids)prepareTrace41267,33349
+int oneBlockEdge(ECL *ecl, int nx, int ny, int i, int j, int it, double ***c,oneBlockEdge1338,35053
+int zBarNumberedBlock(ECL *ecl, int kBlock, int skipVoids,zBarNumberedBlock1385,36196
+double zNumberedBlock(ECL *ecl, int i, int j, int ic, int jc, int kBlock,zNumberedBlock1415,37111
+
+blockops.h,50
+#define _ecl_blockops_h__ecl_blockops_h_36,1914
+
+buildoutlist.c,77
+int buildECLOutList(int nKeyWords, char **keyWords, buildECLOutList35,1889
+
+copy.c,356
+int copySpecGrid(ECL *dEcl, ECL *sEcl)copySpecGrid46,2169
+ int copyPinch(ECL *dEcl, ECL *sEcl)copyPinch70,2667
+int copyCoordSys(ECL *dEcl, ECL *sEcl)copyCoordSys93,3204
+int copyGridUnit(ECL *dEcl, ECL *sEcl)copyGridUnit133,4147
+int copyMapUnits(ECL *dEcl, ECL *sEcl)copyMapUnits153,4616
+int copyMapAxes(ECL *dEcl, ECL *sEcl)copyMapAxes171,5041
+
+copy.h,58
+#define _ecl_copySpecGrid_h__ecl_copySpecGrid_h_36,1918
+
+eclio.h,4088
+#define __eclio_h____eclio_h__36,1909
+#define JG_FEATURES JG_FEATURES42,1965
+#define D_BIG D_BIG45,2064
+#define I_BIG I_BIG46,2085
+#define D_LIL D_LIL47,2105
+#define D_TOL D_TOL48,2127
+#define N_INC_MAX N_INC_MAX50,2148
+#define TOKEN_LENGTH TOKEN_LENGTH52,2170
+#define NAME_LENGTH NAME_LENGTH54,2214
+#define LINE_LENGTH LINE_LENGTH57,2265
+#define D_MISSING D_MISSING60,2298
+#define I_MISSING I_MISSING61,2324
+#define GENERIC_POINTER GENERIC_POINTER63,2348
+#define FREE_ARG FREE_ARG64,2378
+#define ECL_WHITESPACE ECL_WHITESPACE66,2402
+#define ECL_TOKENS ECL_TOKENS67,2441
+#define ECL_TRINKETS ECL_TRINKETS68,2480
+#define ONE_LINE_RECORDS ONE_LINE_RECORDS69,2522
+#define MULTI_SLASH_RECORDS MULTI_SLASH_RECORDS70,2564
+#define MAX(MAX75,2718
+#define MIN(MIN78,2782
+#define APPROX(APPROX81,2834
+#define AVE(AVE82,2984
+typedef struct PINCH /* Eclipse record */PINCH86,3107
+  int set;set88,3151
+  double pVal;pVal89,3162
+  char gap[TOKEN_LENGTH+1];gap90,3177
+  double pinchPV;pinchPV91,3205
+  char topbot[TOKEN_LENGTH+1];topbot92,3223
+  char tMeth[TOKEN_LENGTH+1];tMeth93,3254
+} PINCH;PINCH94,3284
+typedef struct SPECGRID /* Eclipse record */SPECGRID96,3294
+  int set;set98,3341
+  int nx;nx99,3352
+  int ny;ny100,3362
+  int nz;nz101,3372
+  int numRes;numRes102,3382
+  char cylindrical;cylindrical103,3396
+} SPECGRID ;SPECGRID104,3416
+typedef struct COORDSYS /* Eclipse record */COORDSYS106,3430
+  int set;set108,3477
+  int numRes;numRes109,3488
+  int *k1;k1110,3502
+  int *k2;k2111,3513
+  char** comp;comp112,3524
+  char** join;join113,3539
+} COORDSYS;COORDSYS114,3554
+typedef struct MODFILES /* Holds queue of files for includes; read and write */MODFILES116,3567
+  int nInc;nInc118,3649
+  FILE *fp[N_INC_MAX+1];fp119,3661
+  char fn[NAME_LENGTH+1][N_INC_MAX+1];fn120,3686
+} MODFILES;MODFILES121,3725
+typedef struct GRIDUNIT /* Eclipse record */GRIDUNIT123,3738
+  int set;set125,3785
+  char units[TOKEN_LENGTH+1];units126,3796
+  char map[TOKEN_LENGTH+1];map127,3826
+} GRIDUNIT;GRIDUNIT128,3854
+typedef struct MAPAXES /* Optional Eclipse record */MAPAXES130,3867
+  int set;set132,3922
+  double **axes; /* an array with axes133,3933
+  int isReversed; /* flag to indicate that the axis has been flipped */isReversed137,4154
+} MAPAXES;MAPAXES138,4226
+typedef struct MAPUNITS /* Optional Eclipse record */MAPUNITS140,4238
+  int set;set142,4294
+  char units[TOKEN_LENGTH+1];units143,4305
+} MAPUNITS;MAPUNITS144,4335
+typedef struct PROP /* any type property structure */PROP148,4350
+  int set;set150,4406
+  char name[TOKEN_LENGTH+1];name151,4417
+  char name2[TOKEN_LENGTH+1]; name2152,4446
+  int nInd; /* number of indices used for this property; usually 3 BUTnInd155,4616
+  int **bnd; /* bnd[1..nInd][1..2] give lower & upper bounds in each directionbnd157,4739
+  char ptype; /* type is 'i', 'f', or 'd' */ptype161,4987
+  GENERIC_POINTER p; p162,5032
+  GENERIC_POINTER c; /* Holds count data for covariance structure */c164,5123
+  int extremes;extremes165,5192
+  double pMax;	pMax166,5208
+  double pMin; pMin167,5224
+  int stats;stats168,5240
+  double mean;mean169,5253
+  double stdDev;stdDev170,5268
+  int bounds;bounds171,5285
+  int clipped;clipped172,5299
+  double floor;floor173,5314
+  double ceiling;ceiling174,5330
+} PROP;PROP175,5348
+typedef struct ECLECL177,5357
+  char name[NAME_LENGTH+1];name179,5379
+  SPECGRID specGrid;specGrid180,5407
+  MODFILES inFiles;inFiles181,5428
+  MODFILES outFiles;outFiles182,5448
+  GRIDUNIT gridUnit;gridUnit183,5469
+  COORDSYS coordSys;coordSys184,5490
+  MAPUNITS mapUnits;mapUnits185,5511
+  MAPAXES mapAxes;mapAxes186,5532
+  PROP *zCornp;zCornp187,5551
+  PROP *coordp;coordp188,5567
+  PROP *actnump;actnump189,5583
+  PINCH pinch;pinch190,5600
+  double ****zCorn;zCorn191,5615
+  double ***coord;coord192,5635
+  int ***actnum;actnum193,5654
+  int nProp;nProp194,5671
+  int nPropAlloc;nPropAlloc195,5684
+  PROP *prop;	prop196,5702
+} ECL;ECL197,5717
+
+eclutil.c,5869
+#define PROP_BUCKET PROP_BUCKET43,2051
+#define INC_BUCKET INC_BUCKET44,2074
+int initModel(ECL *e)initModel51,2242
+ PROP *initPropVec(ECL *ecl)initPropVec87,2973
+void initProp(PROP *p)initProp120,3926
+ PROP *addPropN(ECL *ecl, char *name, char ptype, addPropN127,4190
+ PROP *addProp0(ECL *ecl, char *name, char ptype, addProp0146,4724
+PROP *allocProp(ECL *ecl, char *name)allocProp165,5298
+void setProp(PROP *pp, char *name, char ptype, setProp204,6343
+int **buildBnd(ECL *ecl, int nInd, va_list ap, char *name)buildBnd217,6720
+int **copyBnd (int n, int ** b)copyBnd262,7736
+int **buildBndGrid(ECL *ecl)buildBndGrid280,8095
+GENERIC_POINTER anyProp(char ptype, int nInd, int **bnd, char *name)anyProp317,8902
+GENERIC_POINTER any1Prop(char ptype, int nInd, int **bnd, char *name)any1Prop361,10063
+GENERIC_POINTER any2Prop(char ptype, int nInd, int **bnd, char *name)any2Prop388,10795
+GENERIC_POINTER any3Prop(char ptype, int nInd, int **bnd, char *name)any3Prop417,11609
+GENERIC_POINTER any4Prop(char ptype, int nInd, int **bnd, char *name)any4Prop449,12524
+int eclError(const char *caller, int code, char *fmt, ...)eclError484,13529
+int reportError(int doExit, const char *caller, int code, char *fmt, ...)reportError507,14214
+void eclExit(ECL *ecl, int status)eclExit538,15139
+void free_anyProp(PROP *p)free_anyProp548,15439
+void free_any1Prop(int nInd, int **bnd, GENERIC_POINTER p, char ptype)free_any1Prop572,16032
+void free_any2Prop(int nInd, int **bnd, GENERIC_POINTER p, char ptype)free_any2Prop599,16703
+void free_any3Prop(int nInd, int **bnd, GENERIC_POINTER p, char ptype)free_any3Prop630,17412
+void free_any4Prop(int nInd, int **bnd, GENERIC_POINTER p, char ptype)free_any4Prop664,18221
+int transProp (PROP *pp, double factor, double transl)transProp701,19119
+int transIProp( PROP *pp, double f, double a)transIProp774,20825
+int transFProp( PROP *pp, double f, double a)transFProp800,21356
+int transDProp( PROP *pp, double f, double a)transDProp826,21883
+int transI1Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transI1Prop853,22488
+int transI2Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transI2Prop872,22971
+int transI3Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transI3Prop895,23575
+int transI4Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transI4Prop922,24297
+int transF1Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transF1Prop953,25135
+int transF2Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transF2Prop973,25610
+int transF3Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transF3Prop996,26204
+int transF4Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transF4Prop1023,26916
+int transD1Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transD1Prop1054,27744
+int transD2Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transD2Prop1070,28160
+int transD3Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transD3Prop1090,28703
+int transD4Prop(int n, int **bnd, GENERIC_POINTER p, double f, double a)transD4Prop1114,29364
+double ddot_ECL(int nrl1, int nrh1, double *v1, ddot_ECL1142,30140
+double *dgetCol(int getCol, int nrl, int nrh, int ncl, int nch, double **m)dgetCol1162,30723
+double *dgetRow(int getRow, int nrl, int nrh, int ncl, int nch, double **m)dgetRow1175,31183
+double **dmmMult(int nrl1, int nrh1, int ncl1, int nch1, double **m1,dmmMult1189,31643
+int dmvMult(int nrl, int nrh, int ncl, int nch, double **m,dmvMult1235,32779
+double det3mat(int nrl, int nrh, int ncl, int nch, double **m)det3mat1266,33851
+int transD2(int nrl, int nrh, int ncl, int nch, double **v,transD21290,34640
+int fetchPropInd( ECL *ecl, char *name)fetchPropInd1304,35005
+int compressProp( ECL *ecl)compressProp1322,35492
+int setAuxPointers( ECL *ecl)setAuxPointers1333,35918
+int checkSpecGrid( ECL *ecl, int *nxp, int *nyp, int *nzp)checkSpecGrid1356,36474
+int calcNinArray(int nInd, int **bnd)calcNinArray1371,36928
+void freeCoordSys(int *k1, int *k2, char **comp, char **join, int n, int l)freeCoordSys1383,37240
+double trilinearInterp(double *p, double *u)trilinearInterp1391,37540
+double trilinearNull(double *p, double *u)trilinearNull1412,37987
+GENERIC_POINTER manageHeap(GENERIC_POINTER heapP, manageHeap1416,38049
+int copyProp(PROP *to, PROP *from)copyProp1473,39749
+int copyArray (GENERIC_POINTER t, int nT, int **bndT, copyArray1498,40306
+GENERIC_POINTER locationOne(GENERIC_POINTER x, int nb, int **bnd, char pt)locationOne1525,40991
+int copyArrayD(GENERIC_POINTER tG, GENERIC_POINTER fG, long n)copyArrayD1561,42364
+int copyArrayF(GENERIC_POINTER tG, GENERIC_POINTER fG, long n)copyArrayF1574,42678
+int copyArrayI(GENERIC_POINTER tG, GENERIC_POINTER fG, long n)copyArrayI1587,42988
+long getNTotal (int nD, int **bnd)getNTotal1600,43292
+GENERIC_POINTER allocAnyArray(char ptype, int nInd, int **bnd)allocAnyArray1614,43612
+GENERIC_POINTER allocAnyArray1(char ptype, int nInd, int **bnd)allocAnyArray11639,44165
+GENERIC_POINTER allocAnyArray2(char ptype, int nInd, int **bnd)allocAnyArray21665,44728
+GENERIC_POINTER allocAnyArray3(char ptype, int nInd, int **bnd)allocAnyArray31695,45411
+GENERIC_POINTER allocAnyArray4(char ptype, int nInd, int **bnd)allocAnyArray41729,46224
+int freeAnyArray(GENERIC_POINTER x, char ptype, int nInd, int **bnd)freeAnyArray1764,47062
+int checkBounds(int nNeed, int **bNeed, int nHave, int **bHave)checkBounds1894,50232
+int checkBoundsStrict(int nNeed, int **bNeed, int nHave, int **bHave)checkBoundsStrict1954,51754
+int checkBoundsVeryStrict(int nNeed, int **bNeed, int nHave, int **bHave)checkBoundsVeryStrict1972,52143
+int checkArrayBounds(int nNeed, int **bNeed, int nHave, int **bHave, int levels)checkArrayBounds1994,52661
+
+eclutil.h,40
+#define _eclutil_h__eclutil_h_36,1909
+
+read.c,1579
+#define PINCH_DEFAULT PINCH_DEFAULT47,2144
+#define GAP_DEFAULT GAP_DEFAULT48,2172
+#define PINCHPV_DEFAULT PINCHPV_DEFAULT49,2198
+#define TOPBOT_DEFAULT TOPBOT_DEFAULT50,2229
+#define TMETH_DEFAULT TMETH_DEFAULT51,2261
+#define DEFAULT_L_UNITS DEFAULT_L_UNITS52,2289
+#define FREE_ARG FREE_ARG54,2323
+int findKey(ECL *ecl, FILE *f, char *keyIn, int toUpper, int rewindF)findKey60,2509
+void freeFindKeyMem(char *key, char* token, char *buffer)freeFindKeyMem117,3989
+int findNextKey(ECL *ecl, FILE *f, int toUpper, int nKeys, char **keysIn)findNextKey125,4312
+void freeFindNextKeyMem(char *token, int nKeys, char **key, char *buffer, freeFindNextKeyMem209,6617
+int r_specGrid(FILE * f, ECL *ecl)r_specGrid224,7115
+int r_pinch(FILE *f, ECL *ecl)r_pinch251,7792
+int r_coord(FILE *f, ECL *ecl)r_coord276,8667
+int r_zCorn(FILE *f, ECL *ecl)r_zCorn336,9923
+int r_prop(FILE *f, ECL *ecl, char *name, char ptype,r_prop399,11610
+int r_propGrid(FILE *f, ECL *ecl, char *name, char ptype)r_propGrid459,12931
+int r_prop1(FILE *f, char *name, GENERIC_POINTER p, char ptype, r_prop1495,13769
+int r_prop2(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop2533,14791
+int r_prop3(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop3579,15996
+int r_prop4(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop4632,17363
+int r_coordSys(FILE *f, ECL *ecl)r_coordSys693,18874
+int r_gridUnit(FILE *f, ECL *ecl)r_gridUnit757,20654
+int r_mapUnits(FILE *f, ECL *ecl)r_mapUnits778,21365
+int r_mapAxes(FILE *f, ECL *ecl)r_mapAxes797,21977
+
+read.h,42
+#define _ecl_read_h__ecl_read_h_36,1910
+
+read_new.c,1761
+#define PINCH_DEFAULT PINCH_DEFAULT47,2144
+#define GAP_DEFAULT GAP_DEFAULT48,2172
+#define PINCHPV_DEFAULT PINCHPV_DEFAULT49,2198
+#define TOPBOT_DEFAULT TOPBOT_DEFAULT50,2229
+#define TMETH_DEFAULT TMETH_DEFAULT51,2261
+#define DEFAULT_L_UNITS DEFAULT_L_UNITS53,2290
+#define FREE_ARG FREE_ARG55,2324
+int findKey(ECL *ecl, char *keyIn, int toUpper, int rewindF)findKey61,2510
+void freeFindKeyMem(char *key, char* token, char *buffer)freeFindKeyMem125,4151
+int findNextKey(ECL *ecl, FILE *f, int toUpper, int nKeys, char **keysIn)findNextKey133,4474
+void freeFindNextKeyMem(char *token, int nKeys, char **key, char *buffer, freeFindNextKeyMem217,6779
+int r_specGrid(FILE * f, ECL *ecl)r_specGrid232,7277
+int r_pinch(FILE *f, ECL *ecl)r_pinch259,7954
+int r_coord(FILE *f, ECL *ecl)r_coord284,8829
+int r_zCorn(FILE *f, ECL *ecl)r_zCorn344,10085
+int r_prop(FILE *f, ECL *ecl, char *name, char ptype,r_prop407,11782
+int r_propGrid(FILE *f, ECL *ecl, char *name, char ptype)r_propGrid467,13103
+int r_prop1(FILE *f, char *name, GENERIC_POINTER p, char ptype, r_prop1503,13941
+int r_prop2(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop2541,14963
+int r_prop3(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop3587,16168
+int r_prop4(FILE *f, char *name, GENERIC_POINTER  p, char ptype, r_prop4640,17535
+int r_coordSys(FILE *f, ECL *ecl)r_coordSys701,19046
+int r_gridUnit(FILE *f, ECL *ecl)r_gridUnit765,20826
+int r_mapUnits(FILE *f, ECL *ecl)r_mapUnits786,21524
+int r_mapAxes(FILE *f, ECL *ecl)r_mapAxes805,22136
+int pushFStack(MODFILES *fStack, char *fName)pushFStack831,22725
+FILE *fpFromStack(MODFILES *fStack)fpFromStack848,23098
+int *clearLastFStack(MODFILES *fStack)clearLastFStack852,23193
+
+records.c,1117
+int getNSlashReqd(char *key,  ECL *ecl)getNSlashReqd42,2106
+int cleanRecord(char *buffer)cleanRecord53,2465
+int scrubRecord(char *buffer, char *elimChars, char replChar)scrubRecord87,2977
+int seekToken1(char *buffer, char *key, int toUpper)seekToken1100,3348
+int makeTokenPristine(char *src, char *dest, size_t maxDestSize, makeTokenPristine123,4050
+int findEndOfRecord( ECL *ecl, char *key, FILE *f)findEndOfRecord167,5154
+int findSlash(FILE *f, char *commentString)findSlash185,5703
+int removeComment (char *b1, char *b2, char *commentString)removeComment226,6804
+int removeTrailingComment(char *b1, char *b2, size_t lineLen, char *commentString)removeTrailingComment266,7745
+void freeWordList(char ** words, int nWords)freeWordList285,8215
+int strtokSafe2(char *buffer, char *tokens, char ***wordp, int nToGet)strtokSafe2294,8380
+#define MAX_WORDS MAX_WORDS383,10788
+int strtokSafeJG(char *buffer, char *tokens, char ***wordp, int nToGet)strtokSafeJG384,10809
+#undef MAX_WORDSMAX_WORDS472,12497
+int strtokSafe(char *buffer, char *tokens, char ***wordp, int nToGet)strtokSafe477,12598
+
+records.h,48
+#define _ecl_records_h__ecl_records_h_36,1913
+
+set.c,683
+#define PINCH_DEFAULT PINCH_DEFAULT44,2068
+#define GAP_DEFAULT GAP_DEFAULT45,2096
+#define PINCHPV_DEFAULT PINCHPV_DEFAULT46,2122
+#define TOPBOT_DEFAULT TOPBOT_DEFAULT47,2153
+#define TMETH_DEFAULT TMETH_DEFAULT48,2185
+#define DEFAULT_L_UNITS DEFAULT_L_UNITS50,2214
+int s_specGrid(ECL *ecl, int nx, int ny, int nz, int numRes, s_specGrid54,2325
+ int s_pinch (ECL *ecl, double pVal, char *gap, s_pinch93,3324
+int s_coordSys(ECL *ecl, int numRes, int *k1, int *k2, s_coordSys134,4348
+int s_gridUnit(ECL *ecl, char *units, char *map)s_gridUnit153,4767
+int s_mapUnits(ECL *ecl, char *units)s_mapUnits165,5132
+int s_mapAxes(ECL *ecl, double **axes)s_mapAxes176,5447
+
+set.h,40
+#define _ecl_set_h__ecl_set_h_36,1909
+
+write.c,1874
+int wRecord(FILE *f, ECL *ecl, char *name)wRecord58,2577
+int wProp(FILE *f,ECL *ecl, char *name)wProp80,3605
+int wSpecGrid(FILE * f, ECL *ecl)wSpecGrid124,4351
+int wDimens(FILE * f, ECL *ecl)wDimens147,4947
+int wNumRes(FILE * f, ECL *ecl)wNumRes170,5505
+int wPinch(FILE *f, ECL *ecl)wPinch193,6059
+int wPropHeader(FILE *f, ECL *ecl, char *name)wPropHeader212,6558
+int wCoordSys(FILE *f, ECL *ecl)wCoordSys227,6936
+int wGridUnit(FILE *f, ECL *ecl)wGridUnit254,7619
+int wMapUnits(FILE *f, ECL *ecl)wMapUnits273,8099
+int wMapAxes(FILE *f, ECL *ecl)wMapAxes293,8567
+int wZCorn(FILE *f, ECL *ecl)wZCorn319,9161
+int wCoord(FILE *f, ECL *ecl, char *name)wCoord364,10277
+int wPropArrayI(FILE *f, GENERIC_POINTER x, int nD, int **b)wPropArrayI408,11079
+int wPropArrayI1(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayI1433,11483
+int wPropArrayI2(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayI2460,11957
+int wPropArrayI3(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayI3489,12474
+int wPropArrayI4(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayI4520,13048
+int wPropArrayF(FILE *f, GENERIC_POINTER x, int nD, int **b)wPropArrayF554,13736
+int wPropArrayF1(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayF1579,14140
+int wPropArrayF2(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayF2606,14622
+int wPropArrayF3(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayF3635,15147
+int wPropArrayF4(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayF4667,15732
+int wPropArrayD(FILE *f, GENERIC_POINTER x, int nD, int **b)wPropArrayD700,16425
+int wPropArrayD1(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayD1725,16829
+int wPropArrayD2(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayD2752,17315
+int wPropArrayD3(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayD3781,17844
+int wPropArrayD4(FILE *f,GENERIC_POINTER x, int **bnd)wPropArrayD4812,18430
+
+write.h,485
+#define _ecl_write_h__ecl_write_h_36,1911
+#define FLOAT_FORMAT FLOAT_FORMAT39,1985
+#define DOUBLE_FORMAT DOUBLE_FORMAT40,2018
+#define INT_FORMAT INT_FORMAT41,2052
+#define FLOAT_ON_LINE FLOAT_ON_LINE42,2085
+#define DOUBLE_ON_LINE DOUBLE_ON_LINE43,2109
+#define INT_ON_LINE INT_ON_LINE44,2134
+#define RECORD_END_FORMAT_NO_NEW RECORD_END_FORMAT_NO_NEW47,2257
+#define RECORD_END_FORMAT_NEW RECORD_END_FORMAT_NEW48,2297
+#define RECORD_END_FORMAT RECORD_END_FORMAT51,2406

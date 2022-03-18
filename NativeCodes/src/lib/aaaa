@@ -1,0 +1,360 @@
+
+Directory ECLIO: make make
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+Generating Makefile...
+Generating Makefile...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+
+Directory NR: make make
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+Generating Makefile...
+Generating Makefile...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+
+Directory cgeom: make make
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+Generating Makefile...
+Generating Makefile...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+
+Directory commandline: make make
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+Generating Makefile...
+Generating Makefile...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+
+Directory kdtree: make make
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+Generating Makefile...
+Generating Makefile...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+
+Directory ECLIO: make depend
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+Making dependencies...
+Making dependencies...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+
+Directory NR: make depend
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+Making dependencies...
+Making dependencies...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+
+Directory cgeom: make depend
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+Making dependencies...
+Making dependencies...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+
+Directory commandline: make depend
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+Making dependencies...
+Making dependencies...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+
+Directory kdtree: make depend
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+Making dependencies...
+Making dependencies...done
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+
+Directory ECLIO: make fast
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+make[2]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+mkdir -p Linux-x86_64-unknown
+chmod g+rwX Linux-x86_64-unknown
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c access.c -o Linux-x86_64-unknown/access.o
+access.c: In function 'fetchActCoord':
+access.c:879:10: warning: 't' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  879 |   return (t);
+      |          ^
+access.c: In function 'fetchKeyList':
+access.c:1207:7: warning: 'strncpy' specified bound depends on the length of the source argument [-Wstringop-overflow=]
+ 1207 |       strncpy (keyWords[nKeyWords],words[0],strlen(words[0])+1);
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+access.c:1207:45: note: length computed here
+ 1207 |       strncpy (keyWords[nKeyWords],words[0],strlen(words[0])+1);
+      |                                             ^~~~~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c blockops.c -o Linux-x86_64-unknown/blockops.o
+blockops.c: In function 'midPointTraceCentredArea':
+blockops.c:534:10: warning: 'y1' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  534 |      dy2 = y3-y1;
+      |      ~~~~^~~~~~~
+blockops.c:532:10: warning: 'x1' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  532 |      dx2 = x3-x1;
+      |      ~~~~^~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c copy.c -o Linux-x86_64-unknown/copy.o
+copy.c: In function 'copyGridUnit':
+copy.c:145:3: warning: 'strncpy' output may be truncated copying 64 bytes from a string of length 64 [-Wstringop-truncation]
+  145 |   strncpy(d->units, s->units, TOKEN_LENGTH);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+copy.c:146:3: warning: 'strncpy' output may be truncated copying 64 bytes from a string of length 64 [-Wstringop-truncation]
+  146 |   strncpy(d->map, s->map, TOKEN_LENGTH);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+copy.c: In function 'copyMapUnits':
+copy.c:165:3: warning: 'strncpy' output may be truncated copying 64 bytes from a string of length 64 [-Wstringop-truncation]
+  165 |   strncpy(d->units, s->units, TOKEN_LENGTH);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c eclutil.c -o Linux-x86_64-unknown/eclutil.o
+eclutil.c: In function 'dmmMult':
+eclutil.c:1211:5: warning: 'nc1' may be used uninitialized in this function [-Wmaybe-uninitialized]
+ 1211 |     reportError(1,routine, 1, "Uncomformable matrices, nr1 = %d, nc2 = %d/n",
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 1212 |       nr1, nc1);
+      |       ~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c read.c -o Linux-x86_64-unknown/read.o
+read.c: In function 'findNextKey':
+read.c:185:5: warning: 'strncpy' specified bound depends on the length of the source argument [-Wstringop-overflow=]
+  185 |     strncpy(key[i],token,(size_t) lKey[i]+1);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+read.c:177:21: note: length computed here
+  177 |     lKey[i] = (int) strlen(token);
+      |                     ^~~~~~~~~~~~~
+In function 'freeFindNextKeyMem',
+    inlined from 'findNextKey' at read.c:207:3:
+read.c:224:15: warning: attempt to free a non-heap object 'buffer' [-Wfree-nonheap-object]
+  224 |   if (buffer) free((FREE_ARG) buffer);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~
+In function 'freeFindNextKeyMem',
+    inlined from 'findNextKey' at read.c:200:2:
+read.c:224:15: warning: attempt to free a non-heap object 'buffer' [-Wfree-nonheap-object]
+  224 |   if (buffer) free((FREE_ARG) buffer);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~
+In function 'freeFindNextKeyMem',
+    inlined from 'findNextKey' at read.c:207:3:
+read.c:224:15: warning: attempt to free a non-heap object 'buffer' [-Wfree-nonheap-object]
+  224 |   if (buffer) free((FREE_ARG) buffer);
+      |               ^~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c records.c -o Linux-x86_64-unknown/records.o
+records.c: In function 'removeTrailingComment':
+records.c:281:8: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  281 |   else strncpy(b2,b1,lenIn);
+      |        ^~~~~~~~~~~~~~~~~~~~
+records.c:271:11: note: length computed here
+  271 |   lenIn = strlen(b1);
+      |           ^~~~~~~~~~
+records.c: In function 'strtokSafe2':
+records.c:338:3: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  338 |   strncpy(b,buffer,lbuffer); b[lbuffer]='\0';
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+records.c:334:13: note: length computed here
+  334 |   lbuffer = strlen(buffer);
+      |             ^~~~~~~~~~~~~~
+records.c: In function 'strtokSafe':
+records.c:527:3: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  527 |   strncpy(b,buffer,lbuffer); b[lbuffer]='\0';
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+records.c:522:13: note: length computed here
+  522 |   lbuffer = strlen(buffer);
+      |             ^~~~~~~~~~~~~~
+records.c:527:3: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  527 |   strncpy(b,buffer,lbuffer); b[lbuffer]='\0';
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+records.c:522:13: note: length computed here
+  522 |   lbuffer = strlen(buffer);
+      |             ^~~~~~~~~~~~~~
+records.c:527:3: warning: 'strncpy' specified size between 18446744071562067968 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+  527 |   strncpy(b,buffer,lbuffer); b[lbuffer]='\0';
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~
+In function 'removeTrailingComment',
+    inlined from 'findSlash' at records.c:201:14:
+records.c:281:8: warning: 'strncpy' output truncated before terminating nul copying as many bytes from a string as its length [-Wstringop-truncation]
+  281 |   else strncpy(b2,b1,lenIn);
+      |        ^~~~~~~~~~~~~~~~~~~~
+records.c: In function 'findSlash':
+records.c:271:11: note: length computed here
+  271 |   lenIn = strlen(b1);
+      |           ^~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c write.c -o Linux-x86_64-unknown/write.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c set.c -o Linux-x86_64-unknown/set.o
+rm -f Linux-x86_64-unknown/libECLIO.a
+ar -q Linux-x86_64-unknown/libECLIO.a Linux-x86_64-unknown/access.o Linux-x86_64-unknown/blockops.o Linux-x86_64-unknown/copy.o Linux-x86_64-unknown/eclutil.o Linux-x86_64-unknown/read.o Linux-x86_64-unknown/records.o Linux-x86_64-unknown/write.o Linux-x86_64-unknown/set.o
+ar: creating Linux-x86_64-unknown/libECLIO.a
+chmod g+rw Linux-x86_64-unknown/libECLIO.a
+make[2]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+
+Directory NR: make fast
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+make[2]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+mkdir -p Linux-x86_64-unknown
+chmod g+rwX Linux-x86_64-unknown
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c nrutil.c -o Linux-x86_64-unknown/nrutil.o
+rm -f Linux-x86_64-unknown/libNR.a
+ar -q Linux-x86_64-unknown/libNR.a Linux-x86_64-unknown/nrutil.o
+ar: creating Linux-x86_64-unknown/libNR.a
+chmod g+rw Linux-x86_64-unknown/libNR.a
+make[2]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+
+Directory cgeom: make fast
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+make[2]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+mkdir -p Linux-x86_64-unknown
+chmod g+rwX Linux-x86_64-unknown
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c edgelist.c -o Linux-x86_64-unknown/edgelist.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c geometry.c -o Linux-x86_64-unknown/geometry.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c heap.c -o Linux-x86_64-unknown/heap.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c getdiagram.c -o Linux-x86_64-unknown/getdiagram.o
+getdiagram.c: In function 'orderVoronoiPolygons':
+getdiagram.c:220:29: warning: 'vR' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  220 |     info->edgeLvertex[i][j] = vR;
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+getdiagram.c: In function 'nearest_regular_lattice':
+getdiagram.c:502:10: warning: 's2minSq' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  502 |        s = fabs(len[j1])/s2minSq;
+      |        ~~^~~~~~~~~~~~~~~~~~~~~~~
+getdiagram.c:484:10: warning: 's1minSq' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  484 |        s = fabs(len[j1])/s1minSq;
+      |        ~~^~~~~~~~~~~~~~~~~~~~~~~
+getdiagram.c: In function 'computeMeanSiteSeparation':
+getdiagram.c:836:21: warning: 'dy' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  836 |    dsq += dx*dx + dy*dy;
+      |                   ~~^~~
+getdiagram.c:836:13: warning: 'dx' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  836 |    dsq += dx*dx + dy*dy;
+      |           ~~^~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c memory.c -o Linux-x86_64-unknown/memory.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c output.c -o Linux-x86_64-unknown/output.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c voronoi.c -o Linux-x86_64-unknown/voronoi.o
+voronoi.c: In function 'voronoi':
+voronoi.c:33:12: warning: 'newintstar.y' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   31 |    if (newsite != (Site *)NULL && (PQempty()
+      |                                   ~~~~~~~~~~
+   32 |            || newsite -> coord.y < newintstar.y
+      |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   33 |            || (newsite->coord.y == newintstar.y
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   34 |             && newsite->coord.x < newintstar.x))) {/* new site is
+      |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c 2Dhull.c -o Linux-x86_64-unknown/2Dhull.o
+2Dhull.c: In function 'getMinimumAreaBoundingRectangle':
+2Dhull.c:296:29: warning: 'uhat[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  296 |    uhat[0] -= u[0]; uhat[1] -= u[1];
+      |                             ^~
+2Dhull.c:296:12: warning: 'uhat[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  296 |    uhat[0] -= u[0]; uhat[1] -= u[1];
+      |            ^~
+2Dhull.c:325:24: warning: 'u[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  325 |     v[0] -= u[0]; v[1] -= u[1];
+      |                        ^~
+2Dhull.c:325:10: warning: 'u[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  325 |     v[0] -= u[0]; v[1] -= u[1];
+      |          ^~
+2Dhull.c:325:24: warning: 'v[1]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  325 |     v[0] -= u[0]; v[1] -= u[1];
+      |                        ^~
+2Dhull.c:325:10: warning: 'v[0]' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  325 |     v[0] -= u[0]; v[1] -= u[1];
+      |          ^~
+rm -f Linux-x86_64-unknown/libcgeom.a
+ar -q Linux-x86_64-unknown/libcgeom.a Linux-x86_64-unknown/edgelist.o Linux-x86_64-unknown/geometry.o Linux-x86_64-unknown/heap.o Linux-x86_64-unknown/getdiagram.o Linux-x86_64-unknown/memory.o Linux-x86_64-unknown/output.o Linux-x86_64-unknown/voronoi.o Linux-x86_64-unknown/2Dhull.o
+ar: creating Linux-x86_64-unknown/libcgeom.a
+chmod g+rw Linux-x86_64-unknown/libcgeom.a
+make[2]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+
+Directory commandline: make fast
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+make[2]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+mkdir -p Linux-x86_64-unknown
+chmod g+rwX Linux-x86_64-unknown
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c commandline.c -o Linux-x86_64-unknown/commandline.o
+rm -f Linux-x86_64-unknown/libcommandline.a
+ar -q Linux-x86_64-unknown/libcommandline.a Linux-x86_64-unknown/commandline.o
+ar: creating Linux-x86_64-unknown/libcommandline.a
+chmod g+rw Linux-x86_64-unknown/libcommandline.a
+make[2]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+
+Directory kdtree: make fast
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+make[2]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+mkdir -p Linux-x86_64-unknown
+chmod g+rwX Linux-x86_64-unknown
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c metric.c -o Linux-x86_64-unknown/metric.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c pqueue.c -o Linux-x86_64-unknown/pqueue.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c optkd.c -o Linux-x86_64-unknown/optkd.o
+optkd.c: In function 'findmaxspread':
+optkd.c:154:9: warning: 'maxdim' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  154 |   return(maxdim);
+      |         ^
+optkd.c: In function 'BuildkdTree':
+optkd.c:192:5: warning: 'maxdim' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  192 |     Selection(points,l,u,m,p->discrim,p);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c eigens.c -o Linux-x86_64-unknown/eigens.o
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c sproullkd.c -o Linux-x86_64-unknown/sproullkd.o
+sproullkd.c: In function 'SPSelection':
+sproullkd.c:78:6: warning: type of 'dimension' defaults to 'int' [-Wimplicit-int]
+   78 | void SPSelection(points, l,N, k,plane,dimension)
+      |      ^~~~~~~~~~~
+sproullkd.c: In function 'BuildSproullTree':
+sproullkd.c:157:16: warning: type of 'dimension' defaults to 'int' [-Wimplicit-int]
+  157 | sproullkdNode *BuildSproullTree(points,l,u,dimension)
+      |                ^~~~~~~~~~~~~~~~
+sproullkd.c: In function 'kdSproullNNQuery':
+sproullkd.c:334:6: warning: type of 'Metric' defaults to 'int' [-Wimplicit-int]
+  334 | int *kdSproullNNQuery(points,dimension, querpoint,numNN,Metric,root,MinkP)
+      |      ^~~~~~~~~~~~~~~~
+sproullkd.c: In function 'BuildSproullTree':
+sproullkd.c:193:41: warning: 'eigenindex' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  193 |       p->plane[n] = eigenvects[dimension*eigenindex + n];
+      |                                ~~~~~~~~~^~~~~~~~~~~
+sproullkd.c: In function 'SPrnnGeneral':
+sproullkd.c:319:17: warning: 'thisx' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  319 |       if (thisx + SPnndist[1] > val) {
+      |           ~~~~~~^~~~~~~~~~~~~
+gcc -Wall -Wno-unused  -O3 -I.. -I../../../include -c dynamic-tree.c -o Linux-x86_64-unknown/dynamic-tree.o
+rm -f Linux-x86_64-unknown/libkdtree.a
+ar -q Linux-x86_64-unknown/libkdtree.a Linux-x86_64-unknown/metric.o Linux-x86_64-unknown/pqueue.o Linux-x86_64-unknown/optkd.o Linux-x86_64-unknown/eigens.o Linux-x86_64-unknown/sproullkd.o Linux-x86_64-unknown/dynamic-tree.o
+ar: creating Linux-x86_64-unknown/libkdtree.a
+chmod g+rw Linux-x86_64-unknown/libkdtree.a
+make[2]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+
+Directory ECLIO: make install
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+cp -fp Linux-x86_64-unknown/libECLIO.a ../../../lib/Linux-x86_64-unknown
+rm -f -r ../../../include/ECLIO
+mkdir -p ../../../include/ECLIO
+cp -fp *.h ../../../include/ECLIO
+chmod -R g+rwX ../../../include/ECLIO
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/ECLIO'
+
+Directory NR: make install
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+cp -fp Linux-x86_64-unknown/libNR.a ../../../lib/Linux-x86_64-unknown
+rm -f -r ../../../include/NR
+mkdir -p ../../../include/NR
+cp -fp *.h ../../../include/NR
+chmod -R g+rwX ../../../include/NR
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/NR'
+
+Directory cgeom: make install
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+cp -fp Linux-x86_64-unknown/libcgeom.a ../../../lib/Linux-x86_64-unknown
+rm -f -r ../../../include/cgeom
+mkdir -p ../../../include/cgeom
+cp -fp *.h ../../../include/cgeom
+chmod -R g+rwX ../../../include/cgeom
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/cgeom'
+
+Directory commandline: make install
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+cp -fp Linux-x86_64-unknown/libcommandline.a ../../../lib/Linux-x86_64-unknown
+rm -f -r ../../../include/commandline
+mkdir -p ../../../include/commandline
+cp -fp *.h ../../../include/commandline
+chmod -R g+rwX ../../../include/commandline
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/commandline'
+
+Directory kdtree: make install
+make[1]: Entering directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'
+cp -fp Linux-x86_64-unknown/libkdtree.a ../../../lib/Linux-x86_64-unknown
+rm -f -r ../../../include/kdtree
+mkdir -p ../../../include/kdtree
+cp -fp *.h ../../../include/kdtree
+chmod -R g+rwX ../../../include/kdtree
+make[1]: Leaving directory '/home/jfield/pubs/glinsky/csiro/csiro_apps/csiro/releases/111115/NativeCodes/src/lib/kdtree'

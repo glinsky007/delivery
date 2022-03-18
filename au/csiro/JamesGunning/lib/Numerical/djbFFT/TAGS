@@ -1,0 +1,27 @@
+
+au_csiro_JamesGunning_lib_Numerical_djbFFT_DJBFFT.h,74
+#define _Included_au_csiro_JamesGunning_lib_Numerical_djbFFT_DJBFFT6,213
+
+cmplxConvolutionsTest.c,17
+int main 13,412
+
+DJBFFTImp.c,342
+#define USE_GETPRIMITIVEARRAYCRITICAL 19,321
+#define TEST_TIMES 22,393
+static double prep_time=25,430
+static int n_calls=26,471
+JNIEXPORT jboolean JNICALL Java_au_csiro_JamesGunning_lib_Numerical_djbFFT_DJBFFT_convolveNative33,599
+JNIEXPORT jboolean JNICALL Java_au_csiro_JamesGunning_lib_Numerical_djbFFT_DJBFFT_convolveNative326,6916
+
+realConvolutionsTest.c,17
+int main 17,465
+
+DJBFFT.java,522
+public final class DJBFFT 55,2522
+  public static final String DJBRelativeDir DJBFFT.DJBRelativeDir67,2881
+  private static boolean haveNativeLibrary DJBFFT.haveNativeLibrary69,2986
+  public static String getFullDJBLibraryPath(DJBFFT.getFullDJBLibraryPath103,3822
+  public static final void convolve(DJBFFT.convolve142,4942
+  public static boolean haveNativeFFT(DJBFFT.haveNativeFFT167,5490
+  public static void disableNativeFFT(DJBFFT.disableNativeFFT175,5611
+  public static void main(DJBFFT.main185,5875

@@ -1,0 +1,58 @@
+
+KmeansClusterer.java,4015
+public class KmeansClusterer88,3452
+  private int[] ic1;KmeansClusterer.ic1104,3898
+  private int[] ic2;KmeansClusterer.ic2105,3919
+  private int[] nc;KmeansClusterer.nc106,3940
+  private int[] ncp;KmeansClusterer.ncp107,3960
+  private int[] itran;KmeansClusterer.itran108,3981
+  private int[] live;KmeansClusterer.live109,4004
+  private double[] an1;KmeansClusterer.an1110,4026
+  private double[] an2;KmeansClusterer.an2111,4050
+  private double[] d;KmeansClusterer.d112,4074
+  private double[] wss;KmeansClusterer.wss113,4096
+  private int[] ifault;KmeansClusterer.ifault114,4120
+  private double[] _centers;KmeansClusterer._centers115,4144
+  public static double BIG KmeansClusterer.BIG116,4173
+  public static boolean VERBOSELY_PRINT_FILE KmeansClusterer.VERBOSELY_PRINT_FILE118,4221
+  private int branchCode,KmeansClusterer.branchCode120,4276
+  private int branchCode,levelCode;KmeansClusterer.levelCode120,4276
+  private HashMap labelsMap;KmeansClusterer.labelsMap121,4312
+  private int nClusters;KmeansClusterer.nClusters122,4341
+  private 	double[][] centers2D;KmeansClusterer.centers2D124,4367
+  private 	double[][] _data;KmeansClusterer._data126,4401
+  private int verbosity=KmeansClusterer.verbosity128,4431
+  public KmeansClusterer(KmeansClusterer.KmeansClusterer130,4459
+  public static void main(KmeansClusterer.main150,5072
+  public static RescalingInfo extremaScaleDataArray(KmeansClusterer.extremaScaleDataArray337,10294
+  private static double[] getPointsFromDataArray(KmeansClusterer.getPointsFromDataArray345,10478
+  private static double[] guessCentersFromDataArray(KmeansClusterer.guessCentersFromDataArray363,10790
+ private static double[] getCentersFromCentersArray(KmeansClusterer.getCentersFromCentersArray390,11599
+  public int doKmeansGeneralClustering(KmeansClusterer.doKmeansGeneralClustering403,12012
+  private double doKmeansDualClustering(KmeansClusterer.doKmeansDualClustering424,12497
+  public void recursivelyClusterUsingKstar2n(KmeansClusterer.recursivelyClusterUsingKstar2n507,14823
+  public void printOutClassification(KmeansClusterer.printOutClassification560,16133
+  public void printOutMeans(KmeansClusterer.printOutMeans583,16675
+  private double[][] compute2Dcenters(KmeansClusterer.compute2Dcenters601,17007
+  private static double KstarThreshold(KmeansClusterer.KstarThreshold652,18263
+  private static double KstarThreshold1D(KmeansClusterer.KstarThreshold1D700,20683
+  private void recursivelyCluster(KmeansClusterer.recursivelyCluster716,21012
+  private double[][] get2Darrayfrom1Darray(KmeansClusterer.get2Darrayfrom1Darray780,22797
+  private void printToFileDualClusterData(KmeansClusterer.printToFileDualClusterData798,23100
+  private int doKmeansClusteringFortranStyle(KmeansClusterer.doKmeansClusteringFortranStyle841,24143
+  public int getNClusters(KmeansClusterer.getNClusters877,25036
+  public int[] getClusterLabels(KmeansClusterer.getClusterLabels886,25213
+  public double[][] getClusterCenters(KmeansClusterer.getClusterCenters895,25400
+  public int[] getNumberOfPointsPerCluster(KmeansClusterer.getNumberOfPointsPerCluster904,25624
+  private static void kmns KmeansClusterer.kmns914,25898
+  private static void optra KmeansClusterer.optra1164,31125
+ private static void qtran KmeansClusterer.qtran1336,34525
+  public static class RescalingInfoKmeansClusterer.RescalingInfo1474,37858
+	public double[] minimums;KmeansClusterer.RescalingInfo.minimums1479,37953
+	public double[] maximums;KmeansClusterer.RescalingInfo.maximums1483,38035
+	private int n,KmeansClusterer.RescalingInfo.n1485,38064
+	private int n,m;KmeansClusterer.RescalingInfo.m1485,38064
+	private double[][] _data;KmeansClusterer.RescalingInfo._data1487,38083
+	public RescalingInfo(KmeansClusterer.RescalingInfo.RescalingInfo1494,38243
+	public void rescale(KmeansClusterer.RescalingInfo.rescale1523,38795
+	public void restoreData(KmeansClusterer.RescalingInfo.restoreData1541,39193

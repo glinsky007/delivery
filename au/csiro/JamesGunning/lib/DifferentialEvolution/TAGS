@@ -1,0 +1,69 @@
+
+de36.c,635
+long  rnd_uni_init;                 /* serves as a seed for rnd_uni()   */rnd_uni_init78,4870
+float c[MAXPOP][MAXDIM], d[MAXPOP][MAXDIM];c79,4946
+float c[MAXPOP][MAXDIM], d[MAXPOP][MAXDIM];d79,4946
+float (*pold)[MAXPOP][MAXDIM], (*pnew)[MAXPOP][MAXDIM], (*pswap)[MAXPOP][MAXDIM];pold80,4991
+float (*pold)[MAXPOP][MAXDIM], (*pnew)[MAXPOP][MAXDIM], (*pswap)[MAXPOP][MAXDIM];pnew80,4991
+float (*pold)[MAXPOP][MAXDIM], (*pnew)[MAXPOP][MAXDIM], (*pswap)[MAXPOP][MAXDIM];pswap80,4991
+void  assignd(int D, float a[], float b[])assignd92,5435
+float rnd_uni(long *idum)rnd_uni109,6060
+main(int argc, char *argv[])main171,8459
+
+DE_methods.java,595
+package au.csiro.JamesGunning.lib.DifferentialEvolution;au.csiro.JamesGunning.lib.DifferentialEvolution7,261
+public interface DE_methods {DE_methods13,380
+  public boolean abortNow();abortNow20,611
+  public boolean wasAborted();wasAborted28,914
+  public void updateNewPoint(double fnew, DoubleMatrix1D xnew,int itCount,int nfeval);updateNewPoint35,1177
+  public void setFlags(boolean setOrReset);setFlags41,1432
+  public double f_to_minimize(DoubleMatrix1D x);f_to_minimize47,1614
+  public void create_initial_generation(int NP,DoubleMatrix2D C);create_initial_generation54,1901
+
+DifferentialEvolution.java,1945
+package au.csiro.JamesGunning.lib.DifferentialEvolution;au.csiro.JamesGunning.lib.DifferentialEvolution1,0
+public class  DifferentialEvolutionDifferentialEvolution37,1263
+  private ErrorHandler EH;EH72,2728
+  private DifferentialEvolution DE;DE73,2755
+  private MersenneTwister ranEngine;ranEngine74,2791
+  private AbstractDistribution Ugen,NPgen;Ugen75,2828
+  private AbstractDistribution Ugen,NPgen;NPgen75,2828
+  private int nfeval=0;          /* number of function evaluations     */nfeval76,2871
+  private DenseDoubleMatrix2D c, d;c77,2945
+  private DenseDoubleMatrix2D c, d;d77,2945
+  private DenseDoubleMatrix2D pOld, pNew, pSwap;pOld78,2981
+  private DenseDoubleMatrix2D pOld, pNew, pSwap;pNew78,2981
+  private DenseDoubleMatrix2D pOld, pNew, pSwap;pSwap78,2981
+  public static final int MAXPOP = 500;MAXPOP84,3113
+  public static final  int MAXGENERATIONS = 1000;MAXGENERATIONS88,3236
+  double F;F92,3316
+  double CR;CR96,3360
+  int strategy;strategy100,3395
+  public static final double DEFAULT_TERMINATION_EPSILON=1.0e-4;DEFAULT_TERMINATION_EPSILON105,3480
+  private int   NP=10;NP108,3589
+  private int   D=1;D110,3655
+  private int seed;seed112,3690
+  private double cvar;cvar115,3754
+  private double epsilon;epsilon118,3825
+  public DifferentialEvolution(int D)DifferentialEvolution124,3956
+  public DifferentialEvolution(int D,int seed,ErrorHandler EH)DifferentialEvolution138,4342
+  public static void main(String argv[])main153,4657
+  public void setControlParameters(double F, double CR, int strategy, double epsilon, int nPopulation)setControlParameters195,6510
+  public void minimize(DE_methods methods)minimize220,7246
+  public double getPopulationCostVariance()getPopulationCostVariance577,20922
+  public int getNumberOfFunctionEvaluations()getNumberOfFunctionEvaluations584,21060
+  private void  assignd(DoubleMatrix1D a,  DoubleMatrix1D b)assignd589,21131
+
+ExampleDE_methods.java,837
+package au.csiro.JamesGunning.lib.DifferentialEvolution;au.csiro.JamesGunning.lib.DifferentialEvolution8,262
+public class ExampleDE_methods implements DE_methods ExampleDE_methods15,428
+  private ErrorHandler EH;EH17,484
+  private double f_current;f_current19,512
+  private DoubleMatrix1D x_current;x_current20,540
+  public boolean abortNow(){return false;}abortNow22,577
+  public boolean wasAborted(){return false;}wasAborted23,620
+  public ExampleDE_methods()ExampleDE_methods25,666
+  public void updateNewPoint(double f, DoubleMatrix1D x, int itCount, int nfeval)updateNewPoint34,875
+  public void setFlags(boolean setOrReset){}setFlags52,1405
+  public double f_to_minimize(DoubleMatrix1D x)f_to_minimize58,1581
+  public void create_initial_generation(int NP, DoubleMatrix2D c)create_initial_generation83,2048

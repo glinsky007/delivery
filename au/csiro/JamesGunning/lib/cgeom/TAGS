@@ -1,0 +1,28 @@
+
+PolygonIntersect.java,1115
+public class PolygonIntersect 16,243
+  public static double intersectionArea(PolygonIntersect.intersectionArea24,491
+  static class Point PolygonIntersect.Point32,745
+	Point(PolygonIntersect.Point.Point34,789
+  static class Box PolygonIntersect.Box36,848
+	Box(PolygonIntersect.Box.Box38,892
+  static class Rng PolygonIntersect.Rng40,959
+	Rng(PolygonIntersect.Rng.Rng42,997
+  static class IPoint PolygonIntersect.IPoint44,1054
+  static class Vertex PolygonIntersect.Vertex45,1094
+  private static void range(PolygonIntersect.range52,1319
+  private static long area(PolygonIntersect.area62,1637
+  private static boolean ovl(PolygonIntersect.ovl67,1799
+  private void cntrib(PolygonIntersect.cntrib77,2033
+    fit(PolygonIntersect.fit82,2170
+    cross(PolygonIntersect.cross110,2844
+  private void inness(PolygonIntersect.inness127,3302
+    inter(PolygonIntersect.inter150,3843
+  private static Point2D[] toPoints2DArray(PolygonIntersect.toPoints2DArray206,5233
+  private static void trial(PolygonIntersect.trial214,5432
+  public static void main(PolygonIntersect.main223,5652
+
+TriangleUtil.java,232
+public class TriangleUtil46,1888
+  public cern.colt.list.IntArrayList[] getReverseLookupList(TriangleUtil.getReverseLookupList69,2818
+  public boolean readFromEleNodeFilenamePair(TriangleUtil.readFromEleNodeFilenamePair89,3377

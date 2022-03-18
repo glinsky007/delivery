@@ -1,0 +1,30 @@
+
+DataSegmentor.java,2392
+package au.csiro.JamesGunning.lib.stat.segmentation;au.csiro.JamesGunning.lib.stat.segmentation38,1912
+public final class DataSegmentorDataSegmentor69,2806
+  private boolean generateAllDPSegmentations = false;generateAllDPSegmentations72,2925
+  private boolean printAllDPSegmentations = false;printAllDPSegmentations74,3010
+  private IntArrayList[] changepts_array;changepts_array76,3062
+  private IntArrayList changepts;   // will point at useful member of changepts_array as requiredchangepts77,3104
+  private double[] data;data78,3202
+  private ArrayList <SortableNumbers> decimationLookups=null;decimationLookups79,3227
+  private int minSegSize = 0;minSegSize80,3289
+  private int prescribedNSegments = -1; // set this >0 to show segmentation with prescribed numberprescribedNSegments81,3319
+  private float minStdDevFrac =0.0f;minStdDevFrac82,3418
+  private boolean usingDecimation = false;usingDecimation83,3455
+  private boolean verb;verb84,3498
+  public static	int MAX_DATA_SIZE_FOR_ML_METHOD = 1400; // MAX IS REALLY 1400;MAX_DATA_SIZE_FOR_ML_METHOD86,3523
+  private static float BAYES_PRIOR_SEG_PENALTY = 1e20f;BAYES_PRIOR_SEG_PENALTY88,3603
+  public DataSegmentor(double[] data)DataSegmentor93,3734
+  public DataSegmentor(double[] data,float minStdDevFrac,int minSegSize,int prescribedNSegments,boolean verb)DataSegmentor108,4363
+  public static void main(String argv[])main131,5243
+  public IntArrayList splitWindowSegment(int window)splitWindowSegment302,10207
+  public IntArrayList aggregativeSegment(boolean useDefaultCutoff, double cutoffscale)aggregativeSegment336,10942
+  private double xValue(int j, double[] xarray)xValue461,14266
+  public void debugPrintSegmentationResults(double[] xarray)debugPrintSegmentationResults470,14508
+  private double segmentVariance(int i_start,int i_end,double[] data)segmentVariance534,16349
+  public IntArrayList dynamicProgrammingMLSegment()dynamicProgrammingMLSegment556,17009
+  private int dynamicProgrammingMLSegmentUsingBIC(int nSegments)dynamicProgrammingMLSegmentUsingBIC602,18152
+  void linSolve2x2(double[][] A,double[] b,double[] x)linSolve2x2966,26863
+  void showCascade(boolean cascade)showCascade983,27225
+  public IntArrayList[] dynamicProgrammingMLSegmentWithDecimationIfRequired(boolean makeFullHierarchy)dynamicProgrammingMLSegmentWithDecimationIfRequired1006,28135

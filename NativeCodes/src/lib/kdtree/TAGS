@@ -1,0 +1,112 @@
+
+dynamic-tree.c,223
+dynamicTree *buildDynamicTree(36,1458
+void killDynamicTree(66,2422
+int* nextDynamicKdOptNNQuery(100,3311
+void resetDynamicTree(193,6514
+int distCompare(213,7104
+void copyMetrics(221,7285
+void restoreMetrics(242,8007
+
+dynamic-tree.h,180
+#define DYNAMIC_TREE_START_SIZE 1,0
+typedef struct INDXPAIRINDXPAIR3,36
+} INDXPAIR;INDXPAIR7,88
+typedef struct dynamicTreedynamicTree9,101
+} dynamicTree;dynamicTree27,720
+
+eigens.c,21
+void eigens(55,1306
+
+eigens.h,17
+void eigens(1,0
+
+main.c,17
+int main(29,704
+
+main-dynamic.c,148
+struct INTPAIRINTPAIR31,902
+#define MAX_DOUBLINGS 37,946
+int main(39,972
+int intPairCompare(141,3589
+void formMultigridTraverseOrder(149,3795
+
+metric.c,113
+double EuclidDist2(11,260
+double ManhattDist(35,755
+double LInfinityDist(60,1252
+double LGeneralDist(88,1822
+
+metric.h,0
+
+nn.h,118
+#define EUCLIDEAN 1,0
+#define MANHATTAN 2,21
+#define L_INFINITY 3,42
+#define L_P 4,63
+#define EUCLIDEAN_GEN 5,84
+
+optkd.c,617
+void Selection(46,1599
+int findmaxspread(82,2473
+optkdNode *BuildkdTree(121,3236
+optkdNode *BuildOptTree(166,4245
+void rnnEuclidean(200,5100
+void setUp2DEuclidenGenMetric(259,6800
+void setUp3DEuclidenGenMetric(305,8246
+void rnnEuclideanGen(441,12100
+void rnnGeneral(524,14377
+int *kdOptNNQuery(579,16038
+INDEX_DIST_PAIR *kdOptNNDistQuery(627,17393
+void KillOptTree(686,19148
+void KillMetricSpace(729,19813
+void optInRegion(750,20337
+void optAddRegion(799,21782
+int optBoundsIntersectRegion(833,22820
+int optBoundsContainsRegion(856,23479
+void optRangeSearch(881,24149
+int *kdOptRectQuery(938,25541
+
+optkd.h,427
+# define __optkd_h__2,20
+#define BUCKETSIZE 4,42
+#  define	MIN(MIN7,78
+#  define	MAX(MAX11,147
+typedef struct INDEX_DIST_PAIRINDEX_DIST_PAIR14,203
+} INDEX_DIST_PAIR;INDEX_DIST_PAIR18,265
+typedef struct optKglobalsoptKglobals21,286
+} optKglobals;optKglobals36,783
+typedef struct optkdnode optkdnode39,800
+} optkdNode;optkdNode46,1048
+#    define  _PARAMS(_PARAMS50,1099
+#    define  _PARAMS(_PARAMS52,1144
+
+pqueue.c,107
+void PQupheap_kd(22,908
+void PQInsert_kd(49,1428
+void PQdownheap_kd(64,1832
+void PQreplace_kd(100,2534
+
+pqueue.h,0
+
+sproullkd.c,455
+#define TESTTREE(TESTTREE25,1038
+#define NEWTREE(NEWTREE26,1116
+#define EPS 28,1223
+float *covar;30,1243
+static int *perm;44,1553
+int *sproullfound;45,1596
+float *SPnndist;46,1615
+void SPSelection(54,1759
+void ComputeCovarience(102,2824
+sproullkdNode *BuildSproullTree(133,3530
+sproullkdNode *BuildSproullkdTree(191,5063
+void SPrnnEuclidean(213,5609
+void SPrnnGeneral(264,7001
+int *kdSproullNNQuery(310,8238
+void KillSproullTree(351,9538
+
+sproullkd.h,113
+#define SPBUCKETSIZE 1,0
+typedef struct sproullkdNode sproullkdNode3,25
+} sproullkdNode;sproullkdNode10,288

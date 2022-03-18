@@ -1,0 +1,107 @@
+
+Fmin.java,81
+public class Fmin Fmin78,1959
+   public static double fmin Fmin.fmin109,3095
+
+Fmin_methods.java,42
+interface Fmin_methods Fmin_methods3,57
+
+FminTest.java,203
+public class FminTest Fmin_methods.FminTest17,242
+   FminTest(FminTest.FminTest22,344
+   public static void main FminTest.main31,499
+   public double f_to_minimize(FminTest.f_to_minimize100,2190
+
+Lmder_fcn.java,36
+interface Lmder_fcn Lmder_fcn3,57
+
+LmderTest_f77.java,372
+public class LmderTest_f77 Lmder_fcn.LmderTest_f7775,1888
+   public static void main LmderTest_f77.main130,3570
+   public void fcn(LmderTest_f77.fcn432,11141
+   public static void ssqjac_f77(LmderTest_f77.ssqjac_f77471,12226
+   public static void initpt_f77(LmderTest_f77.initpt_f77960,22458
+   public static void ssqfcn_f77(LmderTest_f77.ssqfcn_f771271,27534
+
+Lmdif_fcn.java,50
+interface Lmdif_fcn LmderTest_f77.Lmdif_fcn3,57
+
+LmdifTest_f77.java,302
+public class LmdifTest_f77 Lmdif_fcn.LmdifTest_f7775,1886
+   public static void main LmdifTest_f77.main130,3564
+   public void fcn(LmdifTest_f77.fcn432,11113
+   public static void ssqfcn_f77(LmdifTest_f77.ssqfcn_f77473,12029
+   public static void initpt_f77(LmdifTest_f77.initpt_f77936,22125
+
+Minpack_f77.java,663
+public class Minpack_f77 LmdifTest_f77.Minpack_f77100,3032
+   public static void lmder1_f77(Minpack_f77.lmder1_f77215,7950
+   public static void lmder_f77(Minpack_f77.lmder_f77556,21234
+   public static double enorm_f77(Minpack_f77.enorm_f771276,39247
+   public static void qrfac_f77(Minpack_f77.qrfac_f771471,44089
+   public static void qrsolv_f77(Minpack_f77.qrsolv_f771785,52984
+   public static void lmpar_f77(Minpack_f77.lmpar_f772111,62648
+   public static void lmdif1_f77(Minpack_f77.lmdif1_f772543,74576
+   public static void lmdif_f77(Minpack_f77.lmdif_f772848,86584
+   public static void fdjac2_f77(Minpack_f77.fdjac2_f773598,106481
+
+Uncmin_f77.java,2329
+public class Uncmin_f77 Uncmin_f77101,3052
+   public static void optif0_f77(Uncmin_f77.optif0_f77173,6521
+   public static void optif9_f77(Uncmin_f77.optif9_f77376,14329
+   public static void bakslv_f77(Uncmin_f77.bakslv_f77519,19522
+   public static void chlhsn_f77(Uncmin_f77.chlhsn_f77604,21480
+   public static void choldc_f77(Uncmin_f77.choldc_f77901,28445
+   public static void dfault_f77(Uncmin_f77.dfault_f771049,32433
+   public static void dogdrv_f77(Uncmin_f77.dogdrv_f771201,37923
+   public static void dogstp_f77(Uncmin_f77.dogstp_f771330,42090
+   public static void forslv_f77(Uncmin_f77.forslv_f771515,46273
+   public static void fstocd_f77(Uncmin_f77.fstocd_f771622,49452
+   public static void fstofd_f77(Uncmin_f77.fstofd_f771737,53286
+   public static void fstofd_f77(Uncmin_f77.fstofd_f771894,58674
+   public static void grdchk_f77(Uncmin_f77.grdchk_f772042,64083
+   public static void heschk_f77(Uncmin_f77.heschk_f772176,68870
+   public static void hookdr_f77(Uncmin_f77.hookdr_f772383,76104
+   public static void hookst_f77(Uncmin_f77.hookst_f772565,81580
+   public static void hsnint_f77(Uncmin_f77.hsnint_f772793,87001
+   public static void lltslv_f77(Uncmin_f77.lltslv_f772864,88380
+   public static void lnsrch_f77(Uncmin_f77.lnsrch_f772968,91811
+   public static void mvmltl_f77(Uncmin_f77.mvmltl_f773169,96472
+   public static void mvmlts_f77(Uncmin_f77.mvmlts_f773236,97580
+   public static void mvmltu_f77(Uncmin_f77.mvmltu_f773313,98921
+   public static void optchk_f77(Uncmin_f77.optchk_f773392,100707
+   public static void optdrv_f77(Uncmin_f77.optdrv_f773657,109522
+   public static void optstp_f77(Uncmin_f77.optstp_f774350,129260
+   public static void qraux1_f77(Uncmin_f77.qraux1_f774567,135144
+   public static void qraux2_f77(Uncmin_f77.qraux2_f774624,136110
+   public static void qrupdt_f77(Uncmin_f77.qrupdt_f774691,137311
+   public static void result_f77(Uncmin_f77.result_f774808,139424
+   public static void sclmul_f77(Uncmin_f77.sclmul_f775043,143829
+   public static void secfac_f77(Uncmin_f77.secfac_f775110,145390
+   public static void secunf_f77(Uncmin_f77.secunf_f775330,150457
+   public static void sndofd_f77(Uncmin_f77.sndofd_f775536,156428
+   public static void tregup_f77(Uncmin_f77.tregup_f775727,163298
+
+Uncmin_methods.java,55
+public interface Uncmin_methods Uncmin_methods13,501
+
+UncminTest_f77.java,1404
+public class UncminTest_f77 UncminTest_f7717,337
+   UncminTest_f77(UncminTest_f77.UncminTest_f7725,527
+   public static void main UncminTest_f77.main34,688
+  public void updateNewPoint(UncminTest_f77.updateNewPoint365,10019
+   public boolean abortNow(UncminTest_f77.abortNow370,10098
+   public boolean wasAborted(UncminTest_f77.wasAborted376,10170
+   public void  setFlags(UncminTest_f77.setFlags382,10244
+   public double f_to_minimize(UncminTest_f77.f_to_minimize384,10286
+   public void gradient(UncminTest_f77.gradient485,12551
+   public void hessian(UncminTest_f77.hessian610,15438
+  public static class UncminTest_f77_NoDerivs UncminTest_f77.UncminTest_f77_NoDerivs877,22084
+    UncminTest_f77_NoDerivs(UncminTest_f77.UncminTest_f77_NoDerivs.UncminTest_f77_NoDerivs886,22318
+	public void updateNewPoint(UncminTest_f77.UncminTest_f77_NoDerivs.updateNewPoint896,22501
+	public boolean abortNow(UncminTest_f77.UncminTest_f77_NoDerivs.abortNow907,22722
+	public boolean wasAborted(UncminTest_f77.UncminTest_f77_NoDerivs.wasAborted913,22790
+	public void setFlags(UncminTest_f77.UncminTest_f77_NoDerivs.setFlags919,22858
+	public double f_to_minimize(UncminTest_f77.UncminTest_f77_NoDerivs.f_to_minimize937,23067
+	public void gradient(UncminTest_f77.UncminTest_f77_NoDerivs.gradient984,24194
+	public void hessian(UncminTest_f77.UncminTest_f77_NoDerivs.hessian987,24250

@@ -1,0 +1,85 @@
+
+DeliveryLicense.java,239
+package au.csiro.JamesGunning.lib;au.csiro.JamesGunning.lib37,1891
+public class DeliveryLicenseDeliveryLicense42,1968
+  public static String license_text = "DELIVERY - a program for stochastic seismic inversion%n"license_text45,2019
+
+ErrorHandler.java,947
+package au.csiro.JamesGunning.lib;au.csiro.JamesGunning.lib38,1912
+public class ErrorHandlerErrorHandler48,2142
+  private PrintWriter out_w,err_w;out_w50,2170
+  private PrintWriter out_w,err_w;err_w50,2170
+  public ErrorHandler(FileDescriptor fd_out,FileDescriptor fd_err)ErrorHandler57,2308
+  public ErrorHandler()ErrorHandler68,2606
+  public void die()die77,2813
+  public void die_err(String mesg)die_err89,2974
+  public void dieWithStackTrace(String mesg)dieWithStackTrace97,3081
+  public void warn(String mesg)warn106,3213
+  public void print(String mesg)print114,3333
+  public void printf(String mesg, Object... args)printf122,3459
+  public void println(String mesg)println131,3614
+  public void println(String mesg, Object... args)println138,3760
+  public void handleIOException(java.io.IOException ex)handleIOException143,3851
+  public void handleGeneralException(Exception ex)handleGeneralException149,3957
+
+OptionsParser.java,3691
+package au.csiro.JamesGunning.lib;au.csiro.JamesGunning.lib37,1891
+public class OptionsParserOptionsParser44,2022
+  ErrorHandler EH;EH49,2107
+  private LinkedHashMap options = null; // preserves insertion orderoptions52,2165
+  private TreeMap mandatoryargs = null;mandatoryargs53,2234
+  private String callingprog;callingprog54,2274
+  private String extraArgs="";extraArgs55,2304
+  private String spiel="";spiel56,2335
+  private String version=null;version57,2362
+  private String license_text=null;license_text58,2393
+  private StringBuffer argb;argb59,2429
+  private int hP=0; // help priority. Zero by default (highest)hP60,2458
+  private boolean showHelpExtras=false;showHelpExtras61,2522
+  public OptionsParser(String callingprog, ErrorHandler EH)OptionsParser63,2563
+  public boolean parseOptions(String[] args, boolean matchExactly)parseOptions71,2746
+  public String getFullArgsString()getFullArgsString214,6033
+  public String[] getAllMandatoryArgs()getAllMandatoryArgs222,6166
+  public void addMainCommandlineText(String text)addMainCommandlineText238,6587
+  public void addSpielText(String text)addSpielText251,6881
+  public void addVersion(String text)addVersion259,7004
+  public void addLicense(String text)addLicense266,7126
+ public void addMandatoryArg(int arg_no, String name, String description)addMandatoryArg271,7195
+  public void addOption(String short_key, String long_key, int n_args, String type, String description)addOption288,7649
+  public void addOption(String short_key, String long_key, int n_args, String type, String description, int helpPriority)addOption312,8368
+  public void addOption(String short_key, String long_key, int n_args, String type, String args_list, String description) addOption320,8612
+  public void addOption(String short_key, String long_key, int n_args, String type, String args_list, String description, int helpPriority) addOption346,9445
+  public boolean isOptionSet(String key)isOptionSet355,9765
+  public Object[] getOptionValues(String key)getOptionValues365,9994
+  public String getMandatoryArg(int arg_no)getMandatoryArg377,10269
+  public int getNumberMandatoryArgsSupplied()getNumberMandatoryArgsSupplied390,10609
+  public void UsageWithExtras()UsageWithExtras398,10772
+  public void Usage()Usage405,10872
+  private String makeIndentedString(String text, boolean useIndent)makeIndentedString506,13247
+  private class OptionDetailsOptionDetails553,14305
+	boolean is_set=false;is_set555,14339
+	int n_args=0;n_args556,14362
+	String key=null;key557,14377
+	String alt_key=null;alt_key558,14395
+	String arg_string = null;arg_string559,14417
+	String type=null;type560,14444
+	String description=null;description561,14463
+	Object[] values=null;values562,14489
+	int helpPriority=0;helpPriority563,14512
+	private  OptionDetails(String key, String alt_key, int n_args, String type,String description,int hP)OptionDetails568,14594
+	private  OptionDetails(String key, String alt_key, int n_args, String type,String arg_string, String description,int hP)OptionDetails606,15348
+  private class MandatoryDetails implements Comparable MandatoryDetails643,16097
+	int arg_no;arg_no645,16157
+	String name;name646,16170
+	String description;description647,16184
+	String value;value648,16205
+	private  MandatoryDetails(int arg_no,String name, String description)MandatoryDetails650,16221
+	public int  compareTo(Object o)compareTo660,16431
+  public static class OptionsComparator implements Comparator<String>OptionsComparator668,16601
+	public int compare(String o1, String o2) compare671,16676
+	public boolean equals(Object o) equals679,16843
+
+XmlUtils.java,181
+package au.csiro.JamesGunning.lib;au.csiro.JamesGunning.lib38,1912
+public class XmlUtilsXmlUtils43,1993
+  public static String getTextNodeValue(Node n)getTextNodeValue49,2110

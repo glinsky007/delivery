@@ -1,0 +1,1011 @@
+
+4c0.c,523
+const char optid[] = "ppro";optid3,19
+void c2(register complex *a)c25,49
+inline void c4(register complex *a)c418,223
+void c8(register complex *a)c849,736
+void c16(register complex *a)c16132,1912
+void cpass(register complex *a,register const complex *w,register unsigned int n)cpass147,2262
+void c32(register complex *a)c32174,2839
+void c64(register complex *a)c64182,2930
+void c128(register complex *a)c128190,3023
+void c256(register complex *a)c256198,3119
+void c512(register complex *a)c512206,3218
+
+4c1.c,99
+void cpassbig(register complex *a,register const complex *w,register unsigned int n)cpassbig4,65
+
+4c2.c,43
+void c1024(register complex *a)c10243,19
+
+4c3.c,43
+void c2048(register complex *a)c20483,19
+
+4c4.c,43
+void c4096(register complex *a)c40963,19
+
+4c5.c,43
+void c8192(register complex *a)c81923,19
+
+4d0.c,175
+const complex d16[] = {d163,19
+const complex d32[] = {d327,69
+const complex d64[] = {d6411,119
+const complex d128[] = {d12815,169
+const complex d256[] = {d25619,221
+
+4d1.c,35
+const complex d512[] = {d5123,19
+
+4d2.c,37
+const complex d1024[] = {d10243,19
+
+4d3.c,37
+const complex d2048[] = {d20483,19
+
+4d4.c,37
+const complex d4096[] = {d40963,19
+
+4d5.c,37
+const complex d8192[] = {d81923,19
+
+4i.c,491
+#define sqrthalf sqrthalf25,859
+#define VOL VOL27,889
+#define TRANSFORM(TRANSFORM29,922
+#define TRANSFORMHALF(TRANSFORMHALF69,1576
+#define TRANSFORMZERO(TRANSFORMZERO105,2167
+#define UNTRANSFORM(UNTRANSFORM132,2619
+#define UNTRANSFORMHALF(UNTRANSFORMHALF176,3345
+#define UNTRANSFORMZERO(UNTRANSFORMZERO210,3918
+#define R(R235,4352
+#define RHALF(RHALF254,4638
+#define RZERO(RZERO270,4883
+#define V(V281,5043
+#define VHALF(VHALF298,5303
+#define VZERO(VZERO314,5544
+
+4mc.c,984
+void mulc(register complex *a,register complex *b,register unsigned int n)mulc4,39
+void mulc2(complex *a,complex *b) { mulc(a,b,2); }mulc230,571
+void mulc4(complex *a,complex *b) { mulc(a,b,4); }mulc431,622
+void mulc8(complex *a,complex *b) { mulc(a,b,8); }mulc832,673
+void mulc16(complex *a,complex *b) { mulc(a,b,16); }mulc1633,724
+void mulc32(complex *a,complex *b) { mulc(a,b,32); }mulc3234,777
+void mulc64(complex *a,complex *b) { mulc(a,b,64); }mulc6435,830
+void mulc128(complex *a,complex *b) { mulc(a,b,128); }mulc12836,883
+void mulc256(complex *a,complex *b) { mulc(a,b,256); }mulc25637,938
+void mulc512(complex *a,complex *b) { mulc(a,b,512); }mulc51238,993
+void mulc1024(complex *a,complex *b) { mulc(a,b,1024); }mulc102439,1048
+void mulc2048(complex *a,complex *b) { mulc(a,b,2048); }mulc204840,1105
+void mulc4096(complex *a,complex *b) { mulc(a,b,4096); }mulc409641,1162
+void mulc8192(complex *a,complex *b) { mulc(a,b,8192); }mulc819242,1219
+
+4mr.c,864
+void mulr2(real *a,real *b)mulr23,19
+void mulr4(real *a,real *b)mulr413,143
+void mulr(register real *a,register real *b,register unsigned int n)mulr32,443
+void mulr8(real *a,real *b) { mulr(a,b,8); }mulr838,590
+void mulr16(real *a,real *b) { mulr(a,b,16); }mulr1639,635
+void mulr32(real *a,real *b) { mulr(a,b,32); }mulr3240,682
+void mulr64(real *a,real *b) { mulr(a,b,64); }mulr6441,729
+void mulr128(real *a,real *b) { mulr(a,b,128); }mulr12842,776
+void mulr256(real *a,real *b) { mulr(a,b,256); }mulr25643,825
+void mulr512(real *a,real *b) { mulr(a,b,512); }mulr51244,874
+void mulr1024(real *a,real *b) { mulr(a,b,1024); }mulr102445,923
+void mulr2048(real *a,real *b) { mulr(a,b,2048); }mulr204846,974
+void mulr4096(real *a,real *b) { mulr(a,b,4096); }mulr409647,1025
+void mulr8192(real *a,real *b) { mulr(a,b,8192); }mulr819248,1076
+
+4r0.c,443
+void r2(register real *a)r23,19
+void r4(register real *a)r413,141
+void r8(register real *a)r829,373
+void rpass(register real *a,register const complex *w,register unsigned int n)rpass66,968
+void r16(register real *a)r1692,1603
+void r32(register real *a)r32104,1893
+void r64(register real *a)r64111,1980
+void r128(register real *a)r128118,2068
+void r256(register real *a)r256125,2159
+void r512(register real *a)r512132,2252
+
+4r1.c,96
+void rpassbig(register real *a,register const complex *w,register unsigned int n)rpassbig4,65
+
+4r2.c,40
+void r1024(register real *a)r10243,19
+
+4r3.c,40
+void r2048(register real *a)r20483,19
+
+4r4.c,40
+void r4096(register real *a)r40963,19
+
+4r5.c,40
+void r8192(register real *a)r81923,19
+
+4sc.c,1020
+void scalec(register complex *a,register unsigned int n,register real u)scalec4,39
+void scalec2(complex *a) { scalec(a,2,0.5); }scalec225,389
+void scalec4(complex *a) { scalec(a,4,0.25); }scalec426,435
+void scalec8(complex *a) { scalec(a,8,0.125); }scalec827,482
+void scalec16(complex *a) { scalec(a,16,0.0625); }scalec1628,530
+void scalec32(complex *a) { scalec(a,32,0.03125); }scalec3229,581
+void scalec64(complex *a) { scalec(a,64,0.015625); }scalec6430,633
+void scalec128(complex *a) { scalec(a,128,0.0078125); }scalec12831,686
+void scalec256(complex *a) { scalec(a,256,0.00390625); }scalec25632,742
+void scalec512(complex *a) { scalec(a,512,0.001953125); }scalec51233,799
+void scalec1024(complex *a) { scalec(a,1024,0.0009765625); }scalec102434,857
+void scalec2048(complex *a) { scalec(a,2048,0.00048828125); }scalec204835,918
+void scalec4096(complex *a) { scalec(a,4096,0.000244140625); }scalec409636,980
+void scalec8192(complex *a) { scalec(a,8192,0.0001220703125); }scalec819237,1043
+
+4sr.c,961
+void scaler2(real *a)scaler23,19
+void scaler(register real *a,register unsigned int n,register real u)scaler14,165
+void scaler4(real *a) { scaler(a,4,0.25); }scaler449,659
+void scaler8(real *a) { scaler(a,8,0.125); }scaler850,703
+void scaler16(real *a) { scaler(a,16,0.0625); }scaler1651,748
+void scaler32(real *a) { scaler(a,32,0.03125); }scaler3252,796
+void scaler64(real *a) { scaler(a,64,0.015625); }scaler6453,845
+void scaler128(real *a) { scaler(a,128,0.0078125); }scaler12854,895
+void scaler256(real *a) { scaler(a,256,0.00390625); }scaler25655,948
+void scaler512(real *a) { scaler(a,512,0.001953125); }scaler51256,1002
+void scaler1024(real *a) { scaler(a,1024,0.0009765625); }scaler102457,1057
+void scaler2048(real *a) { scaler(a,2048,0.00048828125); }scaler204858,1115
+void scaler4096(real *a) { scaler(a,4096,0.000244140625); }scaler409659,1174
+void scaler8192(real *a) { scaler(a,8192,0.0001220703125); }scaler819260,1234
+
+4u0.c,444
+inline void u4(register complex *a)u43,19
+void u8(register complex *a)u835,539
+void u16(register complex *a)u16121,1728
+void upass(register complex *a,register const complex *w,register unsigned int n)upass136,2078
+void u32(register complex *a)u32164,2693
+void u64(register complex *a)u64172,2784
+void u128(register complex *a)u128180,2877
+void u256(register complex *a)u256188,2973
+void u512(register complex *a)u512196,3072
+
+4u1.c,99
+void upassbig(register complex *a,register const complex *w,register unsigned int n)upassbig4,65
+
+4u2.c,43
+void u1024(register complex *a)u10243,19
+
+4u3.c,43
+void u2048(register complex *a)u20483,19
+
+4u4.c,43
+void u4096(register complex *a)u40963,19
+
+4u5.c,43
+void u8192(register complex *a)u81923,19
+
+4v0.c,406
+void v4(register real *a)v43,19
+void v8(register real *a)v819,247
+void vpass(register real *a,register const complex *w,register unsigned int n)vpass56,838
+void v16(register real *a)v1682,1473
+void v32(register real *a)v3294,1763
+void v64(register real *a)v64101,1850
+void v128(register real *a)v128108,1938
+void v256(register real *a)v256115,2029
+void v512(register real *a)v512122,2122
+
+4v1.c,96
+void vpassbig(register real *a,register const complex *w,register unsigned int n)vpassbig4,65
+
+4v2.c,40
+void v1024(register real *a)v10243,19
+
+4v3.c,40
+void v2048(register real *a)v20483,19
+
+4v4.c,40
+void v4096(register real *a)v40963,19
+
+4v5.c,40
+void v8192(register real *a)v81923,19
+
+8c0.c,523
+const char optid[] = "ppro";optid3,19
+void c2(register complex *a)c25,49
+inline void c4(register complex *a)c418,223
+void c8(register complex *a)c849,736
+void c16(register complex *a)c16132,1912
+void cpass(register complex *a,register const complex *w,register unsigned int n)cpass147,2262
+void c32(register complex *a)c32174,2839
+void c64(register complex *a)c64182,2930
+void c128(register complex *a)c128190,3023
+void c256(register complex *a)c256198,3119
+void c512(register complex *a)c512206,3218
+
+8c1.c,99
+void cpassbig(register complex *a,register const complex *w,register unsigned int n)cpassbig4,65
+
+8c2.c,43
+void c1024(register complex *a)c10243,19
+
+8c3.c,43
+void c2048(register complex *a)c20483,19
+
+8c4.c,43
+void c4096(register complex *a)c40963,19
+
+8c5.c,43
+void c8192(register complex *a)c81923,19
+
+8d0.c,175
+const complex d16[] = {d163,19
+const complex d32[] = {d327,69
+const complex d64[] = {d6411,119
+const complex d128[] = {d12815,169
+const complex d256[] = {d25619,221
+
+8d1.c,35
+const complex d512[] = {d5123,19
+
+8d2.c,37
+const complex d1024[] = {d10243,19
+
+8d3.c,37
+const complex d2048[] = {d20483,19
+
+8d4.c,37
+const complex d4096[] = {d40963,19
+
+8d5.c,37
+const complex d8192[] = {d81923,19
+
+8i.c,491
+#define sqrthalf sqrthalf25,859
+#define VOL VOL27,889
+#define TRANSFORM(TRANSFORM29,922
+#define TRANSFORMHALF(TRANSFORMHALF69,1576
+#define TRANSFORMZERO(TRANSFORMZERO105,2167
+#define UNTRANSFORM(UNTRANSFORM132,2619
+#define UNTRANSFORMHALF(UNTRANSFORMHALF176,3345
+#define UNTRANSFORMZERO(UNTRANSFORMZERO210,3918
+#define R(R235,4352
+#define RHALF(RHALF254,4638
+#define RZERO(RZERO270,4883
+#define V(V281,5043
+#define VHALF(VHALF298,5303
+#define VZERO(VZERO314,5544
+
+8mc.c,984
+void mulc(register complex *a,register complex *b,register unsigned int n)mulc4,39
+void mulc2(complex *a,complex *b) { mulc(a,b,2); }mulc230,571
+void mulc4(complex *a,complex *b) { mulc(a,b,4); }mulc431,622
+void mulc8(complex *a,complex *b) { mulc(a,b,8); }mulc832,673
+void mulc16(complex *a,complex *b) { mulc(a,b,16); }mulc1633,724
+void mulc32(complex *a,complex *b) { mulc(a,b,32); }mulc3234,777
+void mulc64(complex *a,complex *b) { mulc(a,b,64); }mulc6435,830
+void mulc128(complex *a,complex *b) { mulc(a,b,128); }mulc12836,883
+void mulc256(complex *a,complex *b) { mulc(a,b,256); }mulc25637,938
+void mulc512(complex *a,complex *b) { mulc(a,b,512); }mulc51238,993
+void mulc1024(complex *a,complex *b) { mulc(a,b,1024); }mulc102439,1048
+void mulc2048(complex *a,complex *b) { mulc(a,b,2048); }mulc204840,1105
+void mulc4096(complex *a,complex *b) { mulc(a,b,4096); }mulc409641,1162
+void mulc8192(complex *a,complex *b) { mulc(a,b,8192); }mulc819242,1219
+
+8mr.c,864
+void mulr2(real *a,real *b)mulr23,19
+void mulr4(real *a,real *b)mulr413,143
+void mulr(register real *a,register real *b,register unsigned int n)mulr32,443
+void mulr8(real *a,real *b) { mulr(a,b,8); }mulr838,590
+void mulr16(real *a,real *b) { mulr(a,b,16); }mulr1639,635
+void mulr32(real *a,real *b) { mulr(a,b,32); }mulr3240,682
+void mulr64(real *a,real *b) { mulr(a,b,64); }mulr6441,729
+void mulr128(real *a,real *b) { mulr(a,b,128); }mulr12842,776
+void mulr256(real *a,real *b) { mulr(a,b,256); }mulr25643,825
+void mulr512(real *a,real *b) { mulr(a,b,512); }mulr51244,874
+void mulr1024(real *a,real *b) { mulr(a,b,1024); }mulr102445,923
+void mulr2048(real *a,real *b) { mulr(a,b,2048); }mulr204846,974
+void mulr4096(real *a,real *b) { mulr(a,b,4096); }mulr409647,1025
+void mulr8192(real *a,real *b) { mulr(a,b,8192); }mulr819248,1076
+
+8r0.c,443
+void r2(register real *a)r23,19
+void r4(register real *a)r413,141
+void r8(register real *a)r829,373
+void rpass(register real *a,register const complex *w,register unsigned int n)rpass66,968
+void r16(register real *a)r1692,1603
+void r32(register real *a)r32104,1893
+void r64(register real *a)r64111,1980
+void r128(register real *a)r128118,2068
+void r256(register real *a)r256125,2159
+void r512(register real *a)r512132,2252
+
+8r1.c,96
+void rpassbig(register real *a,register const complex *w,register unsigned int n)rpassbig4,65
+
+8r2.c,40
+void r1024(register real *a)r10243,19
+
+8r3.c,40
+void r2048(register real *a)r20483,19
+
+8r4.c,40
+void r4096(register real *a)r40963,19
+
+8r5.c,40
+void r8192(register real *a)r81923,19
+
+8sc.c,1020
+void scalec(register complex *a,register unsigned int n,register real u)scalec4,39
+void scalec2(complex *a) { scalec(a,2,0.5); }scalec225,389
+void scalec4(complex *a) { scalec(a,4,0.25); }scalec426,435
+void scalec8(complex *a) { scalec(a,8,0.125); }scalec827,482
+void scalec16(complex *a) { scalec(a,16,0.0625); }scalec1628,530
+void scalec32(complex *a) { scalec(a,32,0.03125); }scalec3229,581
+void scalec64(complex *a) { scalec(a,64,0.015625); }scalec6430,633
+void scalec128(complex *a) { scalec(a,128,0.0078125); }scalec12831,686
+void scalec256(complex *a) { scalec(a,256,0.00390625); }scalec25632,742
+void scalec512(complex *a) { scalec(a,512,0.001953125); }scalec51233,799
+void scalec1024(complex *a) { scalec(a,1024,0.0009765625); }scalec102434,857
+void scalec2048(complex *a) { scalec(a,2048,0.00048828125); }scalec204835,918
+void scalec4096(complex *a) { scalec(a,4096,0.000244140625); }scalec409636,980
+void scalec8192(complex *a) { scalec(a,8192,0.0001220703125); }scalec819237,1043
+
+8sr.c,961
+void scaler2(real *a)scaler23,19
+void scaler(register real *a,register unsigned int n,register real u)scaler14,165
+void scaler4(real *a) { scaler(a,4,0.25); }scaler449,659
+void scaler8(real *a) { scaler(a,8,0.125); }scaler850,703
+void scaler16(real *a) { scaler(a,16,0.0625); }scaler1651,748
+void scaler32(real *a) { scaler(a,32,0.03125); }scaler3252,796
+void scaler64(real *a) { scaler(a,64,0.015625); }scaler6453,845
+void scaler128(real *a) { scaler(a,128,0.0078125); }scaler12854,895
+void scaler256(real *a) { scaler(a,256,0.00390625); }scaler25655,948
+void scaler512(real *a) { scaler(a,512,0.001953125); }scaler51256,1002
+void scaler1024(real *a) { scaler(a,1024,0.0009765625); }scaler102457,1057
+void scaler2048(real *a) { scaler(a,2048,0.00048828125); }scaler204858,1115
+void scaler4096(real *a) { scaler(a,4096,0.000244140625); }scaler409659,1174
+void scaler8192(real *a) { scaler(a,8192,0.0001220703125); }scaler819260,1234
+
+8u0.c,444
+inline void u4(register complex *a)u43,19
+void u8(register complex *a)u835,539
+void u16(register complex *a)u16121,1728
+void upass(register complex *a,register const complex *w,register unsigned int n)upass136,2078
+void u32(register complex *a)u32164,2693
+void u64(register complex *a)u64172,2784
+void u128(register complex *a)u128180,2877
+void u256(register complex *a)u256188,2973
+void u512(register complex *a)u512196,3072
+
+8u1.c,99
+void upassbig(register complex *a,register const complex *w,register unsigned int n)upassbig4,65
+
+8u2.c,43
+void u1024(register complex *a)u10243,19
+
+8u3.c,43
+void u2048(register complex *a)u20483,19
+
+8u4.c,43
+void u4096(register complex *a)u40963,19
+
+8u5.c,43
+void u8192(register complex *a)u81923,19
+
+8v0.c,406
+void v4(register real *a)v43,19
+void v8(register real *a)v819,247
+void vpass(register real *a,register const complex *w,register unsigned int n)vpass56,838
+void v16(register real *a)v1682,1473
+void v32(register real *a)v3294,1763
+void v64(register real *a)v64101,1850
+void v128(register real *a)v128108,1938
+void v256(register real *a)v256115,2029
+void v512(register real *a)v512122,2122
+
+8v1.c,96
+void vpassbig(register real *a,register const complex *w,register unsigned int n)vpassbig4,65
+
+8v2.c,40
+void v1024(register real *a)v10243,19
+
+8v3.c,40
+void v2048(register real *a)v20483,19
+
+8v4.c,40
+void v4096(register real *a)v40963,19
+
+8v5.c,40
+void v8192(register real *a)v81923,19
+
+accuracy2.c,571
+unsigned int freq[8192];freq9,135
+complex8 testroots[8192];testroots10,160
+complex4 x4[8192];x411,186
+complex8 x8[8192];x812,205
+real4 y4[8192];y413,224
+real8 y8[8192];y814,240
+void doitc4(unsigned int m,void (*fft)(complex4 *),void (*unfft)(complex4 *))doitc416,257
+void doitc8(unsigned int m,void (*fft)(complex8 *),void (*unfft)(complex8 *))doitc875,1829
+void doitr4(unsigned int m,void (*fft)(real4 *),void (*unfft)(real4 *))doitr4134,3401
+void doitr8(unsigned int m,void (*fft)(real8 *),void (*unfft)(real8 *))doitr8184,4619
+main()main234,5837
+
+accuracy.c,995
+#define ROTATE(ROTATE8,114
+real8 myrand()myrand9,175
+complex4 x4[8192];x454,1821
+complex4 y4[8192];y455,1840
+complex4 z4[8192];z456,1859
+complex8 x8[8192];x858,1879
+complex8 y8[8192];y859,1898
+complex8 z8[8192];z860,1917
+void fill4(int n)fill462,1937
+void fill8(int n)fill874,2226
+real8 err4(int n)err486,2515
+real8 err8(int n)err8100,2750
+void doitr4(unsigned int n,void (*fft)(real4 *),void (*unfft)(real4 *),void (*multiply)(real4 *,real4 *),void (*scale)(real4 *))doitr4114,2985
+void doitr8(unsigned int n,void (*fft)(real8 *),void (*unfft)(real8 *),void (*multiply)(real8 *,real8 *),void (*scale)(real8 *))doitr8148,3819
+void doitc4(unsigned int n,void (*fft)(complex4 *),void (*unfft)(complex4 *),void (*multiply)(complex4 *,complex4 *),void (*scale)(complex4 *))doitc4182,4653
+void doitc8(unsigned int n,void (*fft)(complex8 *),void (*unfft)(complex8 *),void (*multiply)(complex8 *,complex8 *),void (*scale)(complex8 *))doitc8206,5219
+main()main230,5785
+
+auto_home.c,36
+char auto_home[] = "\auto_home1,0
+
+auto_home.h,37
+#define AUTO_HOME_HAUTO_HOME_H2,20
+
+auto-str.c,145
+char buf1[256];buf15,64
+substdio ss1 = SUBSTDIO_FDBUF(write,1,buf1,sizeof(buf1));ss16,80
+void puts(s)puts8,139
+main(argc,argv)main14,213
+
+byte_copy.c,41
+void byte_copy(to,n,from)byte_copy3,19
+
+byte_cr.c,43
+void byte_copyr(to,n,from)byte_copyr3,19
+
+byte.h,65
+#define BYTE_HBYTE_H2,15
+#define byte_equal(byte_equal11,197
+
+complex4.h,102
+#define COMPLEX4_HCOMPLEX4_H2,19
+  real4 re;re7,76
+  real4 im;im8,88
+} complex4;complex49,100
+
+complex8.h,102
+#define COMPLEX8_HCOMPLEX8_H2,19
+  real8 re;re7,76
+  real8 im;im8,88
+} complex8;complex89,100
+
+error.c,538
+int error_intr =error_intr6,113
+int error_nomem =error_nomem13,168
+int error_noent = error_noent20,226
+int error_txtbsy =error_txtbsy27,285
+int error_io =error_io34,346
+int error_exist =error_exist41,395
+int error_timeout =error_timeout48,453
+int error_inprogress =error_inprogress55,519
+int error_wouldblock =error_wouldblock62,592
+int error_again =error_again69,665
+int error_pipe =error_pipe76,724
+int error_perm =error_perm83,780
+int error_acces =error_acces90,836
+int error_nodevice =error_nodevice97,895
+
+error.h,29
+#define ERROR_HERROR_H2,16
+
+error_str.c,52
+#define X(X4,39
+char *error_str(i)error_str6,77
+
+exit.h,27
+#define EXIT_HEXIT_H2,15
+
+fftc4.h,65
+#define FFTC4_HFFTC4_H2,16
+#define fftc4_un2 fftc4_un222,539
+
+fftc8.h,65
+#define FFTC8_HFFTC8_H2,16
+#define fftc8_un2 fftc8_un222,539
+
+fftfreq.c,389
+unsigned int fftfreq_c(unsigned int i,unsigned int n)fftfreq_c3,22
+static void doit(unsigned int *f,unsigned int n,unsigned int scale,unsigned int offset)doit19,307
+void fftfreq_ctable(unsigned int *f,unsigned int n)fftfreq_ctable40,676
+unsigned int fftfreq_r(unsigned int i,unsigned int n)fftfreq_r49,803
+void fftfreq_rtable(unsigned int *f,unsigned int n)fftfreq_rtable64,1030
+
+fftfreq.h,33
+#define FFTFREQ_HFFTFREQ_H2,18
+
+fftr4.h,65
+#define FFTR4_HFFTR4_H2,16
+#define fftr4_un2 fftr4_un222,497
+
+fftr8.h,65
+#define FFTR8_HFFTR8_H2,16
+#define fftr8_un2 fftr8_un222,497
+
+hasgethr.h,0
+
+hasrdtsc.h,32
+#define HASRDTSC HASRDTSC2,21
+
+hier.c,22
+void hier()hier3,24
+
+install.c,415
+#define FATAL FATAL10,142
+int fdsourcedir = -1;fdsourcedir12,176
+void h(home,uid,gid,mode)h14,199
+void d(home,subdir,uid,gid,mode)d29,575
+char inbuf[SUBSTDIO_INSIZE];inbuf47,1100
+char outbuf[SUBSTDIO_OUTSIZE];outbuf48,1129
+substdio ssin;ssin49,1160
+substdio ssout;ssout50,1175
+void c(home,subdir,file,uid,gid,mode)c52,1192
+void z(home,subdir,file,len,uid,gid,mode)z102,2741
+main()main140,3937
+
+instcheck.c,364
+#define FATAL FATAL10,147
+#define WARNING WARNING11,182
+void perm(prefix1,prefix2,prefix3,file,type,uid,gid,mode)perm13,222
+void h(home,uid,gid,mode)h43,1104
+void d(home,subdir,uid,gid,mode)d52,1219
+void p(home,fifo,uid,gid,mode)p64,1449
+void c(home,subdir,file,uid,gid,mode)c76,1673
+void z(home,file,len,uid,gid,mode)z91,2026
+main()main104,2263
+
+open.h,27
+#define OPEN_HOPEN_H2,15
+
+open_read.c,43
+int open_read(fn) char *fn;open_read5,61
+
+open_trunc.c,45
+int open_trunc(fn) char *fn;open_trunc5,61
+
+pre4.c,3935
+#define PRE_CPRE_C2,14
+#define SMALLSMALL7,68
+#define optid optid8,82
+#define real real10,107
+#define complex complex11,126
+#define mulc mulc13,152
+#define mulc2 mulc214,175
+#define mulc4 mulc415,200
+#define mulc8 mulc816,225
+#define mulc16 mulc1617,250
+#define mulc32 mulc3218,277
+#define mulc64 mulc6419,304
+#define mulc128 mulc12820,331
+#define mulc256 mulc25621,360
+#define mulc512 mulc51222,389
+#define mulc1024 mulc102423,418
+#define mulc2048 mulc204824,449
+#define mulc4096 mulc409625,480
+#define mulc8192 mulc819226,511
+#define mulr mulr28,543
+#define mulr2 mulr229,566
+#define mulr4 mulr430,591
+#define mulr8 mulr831,616
+#define mulr16 mulr1632,641
+#define mulr32 mulr3233,668
+#define mulr64 mulr6434,695
+#define mulr128 mulr12835,722
+#define mulr256 mulr25636,751
+#define mulr512 mulr51237,780
+#define mulr1024 mulr102438,809
+#define mulr2048 mulr204839,840
+#define mulr4096 mulr409640,871
+#define mulr8192 mulr819241,902
+#define scalec scalec43,934
+#define scalec2 scalec244,961
+#define scalec4 scalec445,990
+#define scalec8 scalec846,1019
+#define scalec16 scalec1647,1048
+#define scalec32 scalec3248,1079
+#define scalec64 scalec6449,1110
+#define scalec128 scalec12850,1141
+#define scalec256 scalec25651,1174
+#define scalec512 scalec51252,1207
+#define scalec1024 scalec102453,1240
+#define scalec2048 scalec204854,1275
+#define scalec4096 scalec409655,1310
+#define scalec8192 scalec819256,1345
+#define scaler scaler58,1381
+#define scaler2 scaler259,1408
+#define scaler4 scaler460,1437
+#define scaler8 scaler861,1466
+#define scaler16 scaler1662,1495
+#define scaler32 scaler3263,1526
+#define scaler64 scaler6464,1557
+#define scaler128 scaler12865,1588
+#define scaler256 scaler25666,1621
+#define scaler512 scaler51267,1654
+#define scaler1024 scaler102468,1687
+#define scaler2048 scaler204869,1722
+#define scaler4096 scaler409670,1757
+#define scaler8192 scaler819271,1792
+#define cpass cpass73,1828
+#define cpassbig cpassbig74,1853
+#define c2 c275,1884
+#define c4 c476,1903
+#define c8 c877,1922
+#define c16 c1678,1941
+#define c32 c3279,1962
+#define c64 c6480,1983
+#define c128 c12881,2004
+#define c256 c25682,2027
+#define c512 c51283,2050
+#define c1024 c102484,2073
+#define c2048 c204885,2098
+#define c4096 c409686,2123
+#define c8192 c819287,2148
+#define upass upass89,2174
+#define upassbig upassbig90,2201
+#define u2 u291,2234
+#define u4 u492,2255
+#define u8 u893,2276
+#define u16 u1694,2297
+#define u32 u3295,2320
+#define u64 u6496,2343
+#define u128 u12897,2366
+#define u256 u25698,2391
+#define u512 u51299,2416
+#define u1024 u1024100,2441
+#define u2048 u2048101,2468
+#define u4096 u4096102,2495
+#define u8192 u8192103,2522
+#define rpass rpass105,2550
+#define rpassbig rpassbig106,2575
+#define r2 r2107,2606
+#define r4 r4108,2625
+#define r8 r8109,2644
+#define r16 r16110,2663
+#define r32 r32111,2684
+#define r64 r64112,2705
+#define r128 r128113,2726
+#define r256 r256114,2749
+#define r512 r512115,2772
+#define r1024 r1024116,2795
+#define r2048 r2048117,2820
+#define r4096 r4096118,2845
+#define r8192 r8192119,2870
+#define vpass vpass121,2896
+#define vpassbig vpassbig122,2923
+#define v2 v2123,2956
+#define v4 v4124,2977
+#define v8 v8125,2998
+#define v16 v16126,3019
+#define v32 v32127,3042
+#define v64 v64128,3065
+#define v128 v128129,3088
+#define v256 v256130,3113
+#define v512 v512131,3138
+#define v1024 v1024132,3163
+#define v2048 v2048133,3190
+#define v4096 v4096134,3217
+#define v8192 v8192135,3244
+#define d16 d16137,3272
+#define d32 d32138,3298
+#define d64 d64139,3324
+#define d128 d128140,3350
+#define d256 d256141,3378
+#define d512 d512142,3406
+#define d1024 d1024143,3434
+#define d2048 d2048144,3464
+#define d4096 d4096145,3494
+#define d8192 d8192146,3524
+
+pre8.c,3907
+#define PRE_CPRE_C2,14
+#define optid optid7,68
+#define real real9,93
+#define complex complex10,112
+#define mulc mulc12,138
+#define mulc2 mulc213,161
+#define mulc4 mulc414,186
+#define mulc8 mulc815,211
+#define mulc16 mulc1616,236
+#define mulc32 mulc3217,263
+#define mulc64 mulc6418,290
+#define mulc128 mulc12819,317
+#define mulc256 mulc25620,346
+#define mulc512 mulc51221,375
+#define mulc1024 mulc102422,404
+#define mulc2048 mulc204823,435
+#define mulc4096 mulc409624,466
+#define mulc8192 mulc819225,497
+#define mulr mulr27,529
+#define mulr2 mulr228,552
+#define mulr4 mulr429,577
+#define mulr8 mulr830,602
+#define mulr16 mulr1631,627
+#define mulr32 mulr3232,654
+#define mulr64 mulr6433,681
+#define mulr128 mulr12834,708
+#define mulr256 mulr25635,737
+#define mulr512 mulr51236,766
+#define mulr1024 mulr102437,795
+#define mulr2048 mulr204838,826
+#define mulr4096 mulr409639,857
+#define mulr8192 mulr819240,888
+#define scalec scalec42,920
+#define scalec2 scalec243,947
+#define scalec4 scalec444,976
+#define scalec8 scalec845,1005
+#define scalec16 scalec1646,1034
+#define scalec32 scalec3247,1065
+#define scalec64 scalec6448,1096
+#define scalec128 scalec12849,1127
+#define scalec256 scalec25650,1160
+#define scalec512 scalec51251,1193
+#define scalec1024 scalec102452,1226
+#define scalec2048 scalec204853,1261
+#define scalec4096 scalec409654,1296
+#define scalec8192 scalec819255,1331
+#define scaler scaler57,1367
+#define scaler2 scaler258,1394
+#define scaler4 scaler459,1423
+#define scaler8 scaler860,1452
+#define scaler16 scaler1661,1481
+#define scaler32 scaler3262,1512
+#define scaler64 scaler6463,1543
+#define scaler128 scaler12864,1574
+#define scaler256 scaler25665,1607
+#define scaler512 scaler51266,1640
+#define scaler1024 scaler102467,1673
+#define scaler2048 scaler204868,1708
+#define scaler4096 scaler409669,1743
+#define scaler8192 scaler819270,1778
+#define cpass cpass72,1814
+#define cpassbig cpassbig73,1839
+#define c2 c274,1870
+#define c4 c475,1889
+#define c8 c876,1908
+#define c16 c1677,1927
+#define c32 c3278,1948
+#define c64 c6479,1969
+#define c128 c12880,1990
+#define c256 c25681,2013
+#define c512 c51282,2036
+#define c1024 c102483,2059
+#define c2048 c204884,2084
+#define c4096 c409685,2109
+#define c8192 c819286,2134
+#define upass upass88,2160
+#define upassbig upassbig89,2187
+#define u2 u290,2220
+#define u4 u491,2241
+#define u8 u892,2262
+#define u16 u1693,2283
+#define u32 u3294,2306
+#define u64 u6495,2329
+#define u128 u12896,2352
+#define u256 u25697,2377
+#define u512 u51298,2402
+#define u1024 u102499,2427
+#define u2048 u2048100,2454
+#define u4096 u4096101,2481
+#define u8192 u8192102,2508
+#define rpass rpass104,2536
+#define rpassbig rpassbig105,2561
+#define r2 r2106,2592
+#define r4 r4107,2611
+#define r8 r8108,2630
+#define r16 r16109,2649
+#define r32 r32110,2670
+#define r64 r64111,2691
+#define r128 r128112,2712
+#define r256 r256113,2735
+#define r512 r512114,2758
+#define r1024 r1024115,2781
+#define r2048 r2048116,2806
+#define r4096 r4096117,2831
+#define r8192 r8192118,2856
+#define vpass vpass120,2882
+#define vpassbig vpassbig121,2909
+#define v2 v2122,2942
+#define v4 v4123,2963
+#define v8 v8124,2984
+#define v16 v16125,3005
+#define v32 v32126,3028
+#define v64 v64127,3051
+#define v128 v128128,3074
+#define v256 v256129,3099
+#define v512 v512130,3124
+#define v1024 v1024131,3149
+#define v2048 v2048132,3176
+#define v4096 v4096133,3203
+#define v8192 v8192134,3230
+#define d16 d16136,3258
+#define d32 d32137,3284
+#define d64 d64138,3310
+#define d128 d128139,3336
+#define d256 d256140,3364
+#define d512 d512141,3392
+#define d1024 d1024142,3420
+#define d2048 d2048143,3450
+#define d4096 d4096144,3480
+#define d8192 d8192145,3510
+
+readwrite.h,37
+#define READWRITE_HREADWRITE_H2,20
+
+real4.h,61
+#define REAL4_HREAL4_H2,16
+typedef float real4;real44,33
+
+real8.h,62
+#define REAL8_HREAL8_H2,16
+typedef double real8;real84,33
+
+speed.c,793
+void nomem()nomem8,116
+complex4 *x4;x414,198
+complex8 *x8;x815,212
+real4 *y4;y416,226
+real8 *y8;y817,237
+timing start;start19,249
+timing_basic startb;startb20,263
+timing finish;finish21,284
+timing_basic finishb;finishb22,299
+#define TIMINGS TIMINGS24,322
+#define SIZES SIZES25,340
+timing t[2][TIMINGS];t27,358
+#define TIME(TIME29,381
+#define TIMESIZES(TIMESIZES39,606
+double tnothing[TIMINGS];tnothing55,1090
+double tplus[2][2][SIZES][TIMINGS];tplus56,1116
+double tminus[2][2][SIZES][TIMINGS];tminus57,1152
+double tscale[2][2][SIZES][TIMINGS];tscale58,1189
+double tmul[2][2][SIZES][TIMINGS];tmul59,1226
+int size[SIZES] =size61,1262
+void doc4()doc464,1345
+void doc8()doc873,1533
+void dor4()dor482,1721
+void dor8()dor891,1909
+main()main103,2164
+
+strerr_die.c,114
+void strerr_warn(x1,x2,x3,x4,x5,x6,se)strerr_warn6,80
+void strerr_die(e,x1,x2,x3,x4,x5,x6,se)strerr_die30,691
+
+strerr.h,1289
+#define STRERR_HSTRERR_H2,17
+struct strerrstrerr4,35
+  struct strerr *who;who6,52
+  char *x;x7,74
+  char *y;y8,85
+  char *z;z9,96
+#define STRERR(STRERR20,254
+#define STRERR_SYS(STRERR_SYS23,336
+#define STRERR_SYS3(STRERR_SYS325,431
+#define strerr_warn6(strerr_warn628,532
+#define strerr_warn5(strerr_warn530,643
+#define strerr_warn4(strerr_warn432,757
+#define strerr_warn3(strerr_warn334,874
+#define strerr_warn2(strerr_warn236,994
+#define strerr_warn1(strerr_warn138,1117
+#define strerr_die6(strerr_die641,1244
+#define strerr_die5(strerr_die543,1359
+#define strerr_die4(strerr_die445,1477
+#define strerr_die3(strerr_die347,1598
+#define strerr_die2(strerr_die249,1722
+#define strerr_die1(strerr_die151,1849
+#define strerr_die6sys(strerr_die6sys54,1980
+#define strerr_die5sys(strerr_die5sys56,2084
+#define strerr_die4sys(strerr_die4sys58,2191
+#define strerr_die3sys(strerr_die3sys60,2301
+#define strerr_die2sys(strerr_die2sys62,2414
+#define strerr_die1sys(strerr_die1sys64,2530
+#define strerr_die6x(strerr_die6x67,2650
+#define strerr_die5x(strerr_die5x69,2760
+#define strerr_die4x(strerr_die4x71,2873
+#define strerr_die3x(strerr_die3x73,2989
+#define strerr_die2x(strerr_die2x75,3108
+#define strerr_die1x(strerr_die1x77,3230
+
+strerr_sys.c,84
+struct strerr strerr_sys;strerr_sys4,40
+void strerr_sysinit()strerr_sysinit6,67
+
+str.h,61
+#define STR_HSTR_H2,14
+#define str_equal(str_equal12,227
+
+str_len.c,37
+unsigned int str_len(s)str_len3,18
+
+subfderr.c,154
+char subfd_errbuf[256];subfd_errbuf5,65
+static substdio it = SUBSTDIO_FDBUF(write,2,subfd_errbuf,256);it6,89
+substdio *subfderr = &it;subfderr7,152
+
+subfd.h,29
+#define SUBFD_HSUBFD_H2,16
+
+substdi.c,326
+static int oneread(op,fd,buf,len)oneread5,60
+static int getthis(s,buf,len)getthis20,302
+int substdio_feed(s)substdio_feed36,570
+int substdio_bget(s,buf,len)substdio_bget53,863
+int substdio_get(s,buf,len)substdio_get66,1156
+char *substdio_peek(s)substdio_peek79,1443
+void substdio_seek(s,len)substdio_seek85,1515
+
+substdio.c,57
+void substdio_fdbuf(s,op,fd,buf,len)substdio_fdbuf3,23
+
+substdio_copy.c,49
+int substdio_copy(ssout,ssin)substdio_copy3,23
+
+substdio.h,521
+#define SUBSTDIO_HSUBSTDIO_H2,19
+typedef struct substdio {substdio4,39
+  char *x;x5,65
+  int p;p6,76
+  int n;n7,85
+  int fd;fd8,94
+  int (*op)();op9,104
+} substdio;substdio10,119
+#define SUBSTDIO_FDBUF(SUBSTDIO_FDBUF12,132
+#define substdio_fileno(substdio_fileno31,585
+#define SUBSTDIO_INSIZE SUBSTDIO_INSIZE33,623
+#define SUBSTDIO_OUTSIZE SUBSTDIO_OUTSIZE34,652
+#define substdio_PEEK(substdio_PEEK36,683
+#define substdio_SEEK(substdio_SEEK37,728
+#define substdio_BPUTC(substdio_BPUTC39,804
+
+substdo.c,404
+static int allwrite(op,fd,buf,len)allwrite6,77
+int substdio_flush(s)substdio_flush27,466
+int substdio_bput(s,buf,len)substdio_bput38,618
+int substdio_put(s,buf,len)substdio_put55,973
+int substdio_putflush(s,buf,len)substdio_putflush80,1485
+int substdio_bputs(s,buf)substdio_bputs89,1665
+int substdio_puts(s,buf)substdio_puts96,1782
+int substdio_putsflush(s,buf)substdio_putsflush103,1897
+
+timing.h,671
+#define TIMING_HTIMING_H2,17
+typedef struct timeval timing_basic;timing_basic9,125
+#define timing_basic_now(timing_basic_now10,162
+#define timing_basic_diff(timing_basic_diff11,230
+typedef struct { unsigned long t[2]; } timing;t16,384
+typedef struct { unsigned long t[2]; } timing;timing16,384
+#define timing_now(timing_now17,431
+#define timing_diff(timing_diff18,521
+typedef struct { hrtime_t t; } timing;t23,659
+typedef struct { hrtime_t t; } timing;timing23,659
+#define timing_now(timing_now24,698
+#define timing_diff(timing_diff25,743
+#define timing timing29,805
+#define timing_now timing_now30,833
+#define timing_diff timing_diff31,869
+
+trycpp.c,16
+main()main1,0
+
+trygethr.c,17
+main()main4,46
+
+tryrdtsc.c,39
+void nope()nope3,21
+main()main8,49
+
+x86cpuid.c,39
+void nope()nope3,21
+main()main8,49

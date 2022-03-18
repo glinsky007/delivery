@@ -1,0 +1,285 @@
+
+BenchMarkLA.java,183
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical6,245
+public class BenchMarkLABenchMarkLA8,291
+  public static void main(String argv[])main10,318
+
+CholeskyInverse.java,444
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical50,2558
+public class CholeskyInverse extends cern.colt.matrix.linalg.CholeskyDecompositionCholeskyInverse61,2977
+ public CholeskyInverse(DoubleMatrix2D A)CholeskyInverse63,3062
+  public void getCholeskyInverseInPlace(DoubleMatrix2D L) getCholeskyInverseInPlace77,3377
+ public DoubleMatrix2D getCholeskyInverse(DoubleMatrix2D L) getCholeskyInverse101,4011
+
+CholeskyRightDecomposition.java,625
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical50,2556
+public class CholeskyRightDecomposition CholeskyRightDecomposition61,2975
+  private DoubleMatrix2D R;R64,3076
+  private int n;n66,3105
+  private boolean isSymmetricPositiveDefinite;isSymmetricPositiveDefinite68,3123
+  public CholeskyRightDecomposition(DoubleMatrix2D A) CholeskyRightDecomposition78,3423
+  public DoubleMatrix2D getR() {getR119,4390
+  public boolean isSymmetricPositiveDefinite() {isSymmetricPositiveDefinite127,4614
+  public void getCholeskyRightInverse(DoubleMatrix2D R)getCholeskyRightInverse132,4706
+
+DenseDoubleMatrix1D.java,751
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical48,2459
+public class DenseDoubleMatrix1D extends cern.colt.matrix.impl.DenseDoubleMatrix1DDenseDoubleMatrix1D57,2651
+  public DenseDoubleMatrix1D(double[] values)DenseDoubleMatrix1D59,2736
+  public DenseDoubleMatrix1D(int size) DenseDoubleMatrix1D63,2806
+  protected DenseDoubleMatrix1D(int size, double[] elements, int zero, int stride) DenseDoubleMatrix1D76,3241
+  double[] getElements() {return elements;}getElements81,3370
+  int getStride() { return stride;}getStride82,3414
+  int getIndex0() { return index(0);}getIndex083,3450
+  public DoubleMatrix1D like(int size) like84,3488
+  public DoubleMatrix2D like2D(int rows, int columns) like2D88,3575
+
+DenseDoubleMatrix2D.java,863
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical48,2459
+public class DenseDoubleMatrix2D extends cern.colt.matrix.impl.DenseDoubleMatrix2D implements MatrixInterface2DDenseDoubleMatrix2D57,2728
+  public DenseDoubleMatrix2D(double[][] values)DenseDoubleMatrix2D59,2842
+  public DenseDoubleMatrix2D(int rows, int columns) DenseDoubleMatrix2D63,2914
+  public cern.colt.matrix.DoubleMatrix2D like(int rows, int columns) {like77,3732
+  public double[] getElements()getElements84,3918
+  public void lowerTriangularMult(double[] ans, cern.colt.matrix.DoubleMatrix1D rhs, int rowStart, int rowFinish)lowerTriangularMult96,4197
+    public DoubleMatrix1D like1D(int size) {like1D175,6606
+  protected DoubleMatrix1D like1D(int size, int zero, int stride) like1D188,7435
+  public static void main(String[] args)main201,7649
+
+DenseDoubleMatrix3D.java,1284
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical47,2456
+public class DenseDoubleMatrix3D extends cern.colt.matrix.impl.DenseDoubleMatrix3D implements MatrixInterface3D DenseDoubleMatrix3D57,2695
+  private double A_neg1=0,A_0=1,A_1=0,A_2=0,wt_last=0;A_neg160,2863
+  private double A_neg1=0,A_0=1,A_1=0,A_2=0,wt_last=0;A_060,2863
+  private double A_neg1=0,A_0=1,A_1=0,A_2=0,wt_last=0;A_160,2863
+  private double A_neg1=0,A_0=1,A_1=0,A_2=0,wt_last=0;A_260,2863
+  private double A_neg1=0,A_0=1,A_1=0,A_2=0,wt_last=0;wt_last60,2863
+  public DenseDoubleMatrix3D(double[][][] values)DenseDoubleMatrix3D62,2919
+  public DenseDoubleMatrix3D(int slices,int rows, int columns) DenseDoubleMatrix3D66,2993
+  public DenseDoubleMatrix3D(DenseDoubleMatrix3D src) DenseDoubleMatrix3D74,3149
+  public DoubleMatrix2D viewSlice(int slice)viewSlice80,3274
+  public double[] viewElements()viewElements85,3360
+  public int getElementIndex(int slice, int row, int column)getElementIndex90,3420
+  public int getColumnStride()getColumnStride95,3592
+  public double interpolateQuick(int i,int j,int k,double wt)interpolateQuick105,3943
+  public double interpolate3DQuick(int i,int j,int k,double wt,double xWt,double yWt)interpolate3DQuick136,5294
+
+FFT.java,1964
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical38,1912
+public final class FFTFFT76,3318
+  public static void main(String[] args)main85,3588
+  public static void four1(DoubleMatrix1D data,int nn,int isign)four1282,8979
+  public static void twofft(DoubleMatrix1D data1, DoubleMatrix1D data2, DoubleMatrix1D fft1, twofft352,10590
+ public static void realft(DoubleMatrix1D data, int n, int isign)realft405,12218
+  public static void convlv(DoubleMatrix1D data, int n,DoubleMatrix1D respns, convlv466,13711
+  public static void four1(double data[], int nn, int isign)four1534,15586
+  public static void four1ZO(double data[], int nn, int isign)four1ZO595,16817
+  public static void realft(double data[], int n, int isign)realft665,18099
+  public static void realftZO(double data[], int n, int isign)realftZO726,19451
+  public static void twofft(double data1[], double data2[], double fft1[], double fft2[],int n)twofft792,20881
+  public static void twofftZO(double data1[], double data2[], double fft1[], double fft2[],int n)twofftZO831,21787
+  public static void convlv(double data[], int n, double respns[], int m, int isign, double ans[])convlv873,22714
+  public static void convlvZO(double data[], int n, double respns[], int m, int isign, double ans[])convlvZO918,23922
+  public static void convlv_clean(double data[], int n, double respns[], int isign, double ans[])convlv_clean968,25261
+  public static void convlvZO_clean(double data[], int n, double respns[], int isign, double ans[])convlvZO_clean1016,26497
+  public static void fourn(double data[],  int nn[], int ndim, int isign)fourn1053,27375
+  public static void rlft3(au.csiro.JamesGunning.lib.Numerical.DenseDoubleMatrix3D data, double speq[][], int isign)rlft31126,29294
+  public static int getNearestPowerOfTwo(int dataSize)getNearestPowerOfTwo1213,32037
+  public static double[][] fft_1d(  double[][] array )fft_1d1238,32587
+
+Hypercube.java,704
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical37,1911
+public final class HypercubeHypercube44,2092
+  private int dim,Np;dim47,2142
+  private int dim,Np;Np47,2142
+  private int curDim;curDim48,2164
+  private int curPoint;curPoint49,2186
+  float[] curOffsets;curOffsets50,2210
+  float[][] offsets;offsets51,2232
+  private Hypercube(int dim,int Np)Hypercube54,2255
+  public static float [][] createHypercubeList(int dim, int Np)createHypercubeList70,2612
+  private float [][] createHyperCube()createHyperCube79,2760
+  private void populate(float[] curOffsets, float[][] offsets)populate113,3412
+  public static void main(String argv[])main145,4003
+
+IntervalBisectionEnumerator.java,814
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical21,541
+public class IntervalBisectionEnumerator IntervalBisectionEnumerator25,632
+  int n;n27,676
+  int n_pts;n_pts28,685
+  boolean showTree = false;showTree29,698
+  boolean sequenceAsSmallToBig = false;sequenceAsSmallToBig30,726
+  ArrayList<int[]>points;points31,766
+  int[] current_map;current_map32,792
+  public static void main(String[] args) main37,840
+  public IntervalBisectionEnumerator(boolean showTree,boolean noOrderingRestriction,IntervalBisectionEnumerator136,2716
+  void enumerate_DP(int n)enumerate_DP160,3198
+  public ArrayList<int[]> getPartitions()getPartitions243,4802
+  private void merge_enumerate(int n, int size)merge_enumerate249,4870
+  void dumpCurrentList()dumpCurrentList330,6450
+
+LinearInterpolation.java,663
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical38,1912
+public final class LinearInterpolationLinearInterpolation50,2128
+  private double xa[];xa52,2169
+  private double ya[];ya53,2192
+  private int last_indx=0;last_indx56,2272
+  private int n;n57,2299
+  ErrorHandler EH;EH59,2317
+  public LinearInterpolation(double x[], double y[], int n, ErrorHandler EH)LinearInterpolation68,2664
+  public static void main(String argv[])main79,2820
+  public double interpolate(double x, boolean useLastValueInSearch)interpolate131,4182
+  private void showState()showState177,4989
+  private int hunt(double x)hunt186,5185
+
+MachineConstants.java,215
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical37,1911
+public class MachineConstantsMachineConstants39,1957
+  public static double EPSILON_SMALL = 1.11e-16;EPSILON_SMALL44,2041
+
+MatrixInterface2D.java,456
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical48,2459
+public interface MatrixInterface2DMatrixInterface2D54,2621
+  public void  lowerTriangularMult(double[] ans, cern.colt.matrix.DoubleMatrix1D w, int rowMin,int rowMax);lowerTriangularMult56,2658
+  public double getQuick(int i, int j);getQuick57,2766
+  public cern.colt.matrix.DoubleMatrix2D viewPart(int row, int column, int height, int width) ;viewPart58,2806
+
+MatrixInterface3D.java,410
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical48,2459
+public interface MatrixInterface3DMatrixInterface3D56,2649
+  public DoubleMatrix2D viewSlice(int slice);viewSlice58,2686
+  public int getElementIndex(int slice,int row, int column);getElementIndex59,2732
+  public double[] viewElements();viewElements60,2793
+  public int getColumnStride();getColumnStride61,2827
+
+ModifiedCholeskyLeftDecomposition.java,2132
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical125,4724
+public class ModifiedCholeskyLeftDecomposition ModifiedCholeskyLeftDecomposition139,5044
+  public final static double mcheps = MachineConstants.EPSILON_SMALL;mcheps144,5152
+  private final static double tau = 4.80621738393e-6; // Math.pow(mcheps,1.0/3.0);tau145,5222
+  private final static double taubar = 2.309972554166e-11; // mcheps^2/3taubar146,5305
+  private final static double MU = 0.1;  MU147,5378
+  private int[] P;P149,5421
+  private DoubleMatrix2D _A;_A150,5440
+  private int n;   // size of An151,5469
+  private boolean _preScale=false;_preScale154,5524
+  private boolean phase1 = true;phase1156,5560
+  private double delta=0;delta157,5593
+  private double ming=0;ming158,5619
+  private double taugam=0;taugam159,5644
+  private double taubargam=0;taubargam160,5671
+  private double mugam=0;mugam161,5701
+  private double[] diagScale=null;diagScale162,5727
+  public static void main(String argv[])main168,5902
+  public ModifiedCholeskyLeftDecomposition(DoubleMatrix2D A)ModifiedCholeskyLeftDecomposition488,14719
+  public ModifiedCholeskyLeftDecomposition(DoubleMatrix2D A, boolean preScale,boolean scaleWithinMachEpsRange)ModifiedCholeskyLeftDecomposition524,15845
+  public int[] getPermutation()getPermutation607,17729
+  public DoubleMatrix2D getL()getL617,17989
+  void modchl(int n,DoubleMatrix2D A,double[] g,modchl626,18160
+  void init(int n,DoubleMatrix2D A,int[] P,double[] g,double[] E,init977,28478
+  void gersch(int n, DoubleMatrix2D A, int j, double[] g)gersch1020,29384
+  void fin2by2(int n, DoubleMatrix2D A, double[] E, int j, double tau)fin2by21060,30529
+  public DoubleMatrix1D solve(DoubleMatrix1D x, DoubleMatrix1D  b)solve1155,33623
+  public double[] solve(double[] x, double[] b)solve1228,35174
+  public float[] solve(float[] x, float[] b)solve1301,36662
+  public static DoubleMatrix2D getInverseViaCholesky(DoubleMatrix2D C)getInverseViaCholesky1382,38103
+  public static void getCholeskyLeftInverse(DoubleMatrix2D L)getCholeskyLeftInverse1426,39250
+
+ModifiedCholeskyRightDecomposition.java,1945
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical50,2556
+public class ModifiedCholeskyRightDecomposition ModifiedCholeskyRightDecomposition63,3053
+  private DoubleMatrix2D R;R66,3162
+  private DoubleMatrix2D _A;  // reference to calling A_A67,3190
+  private int n;n69,3247
+  private boolean isSymmetricPositiveDefinite;isSymmetricPositiveDefinite71,3265
+  private boolean useBlockDiagMethod = false;useBlockDiagMethod72,3312
+  private boolean isDiag = false;isDiag73,3358
+  public static int MAX_BLOCK_SIZE_FOR_BLOCK_DIAG_METHOD = 20;MAX_BLOCK_SIZE_FOR_BLOCK_DIAG_METHOD76,3444
+  private static final boolean debug = false;debug79,3541
+  private static final double DEBUG_MAX_ERROR = 1e-10;DEBUG_MAX_ERROR80,3587
+  public static void main(String argv[])main85,3678
+  public ModifiedCholeskyRightDecomposition(DoubleMatrix2D A) ModifiedCholeskyRightDecomposition159,5584
+  public ModifiedCholeskyRightDecomposition(DoubleMatrix2D A, boolean testForDiagonality) ModifiedCholeskyRightDecomposition174,6087
+  private void computeModifiedCholeskyRightDecomposition(DoubleMatrix2D A)computeModifiedCholeskyRightDecomposition231,7612
+  private void debugTestCholeskyMultiplication()debugTestCholeskyMultiplication313,9992
+  public DoubleMatrix2D getR() {getR341,10716
+  public boolean isSymmetricPositiveDefinite() {isSymmetricPositiveDefinite349,10940
+  public void getCholeskyRightInverse(DoubleMatrix2D R)getCholeskyRightInverse364,11429
+  public class BlockDiagTest implements cern.colt.function.IntIntDoubleFunctionBlockDiagTest421,12737
+	private boolean isDiag=true;isDiag423,12821
+	private int n;n424,12851
+	private int[] jMax;jMax425,12867
+	public BlockDiagTest(DoubleMatrix2D A)BlockDiagTest428,12938
+	public double apply(int i, int j, double value) apply440,13237
+	public boolean isDiag()isDiag449,13421
+	public int getMaxBlockSize()getMaxBlockSize458,13709
+
+NativeArraySpeedTest.java,206
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical1,0
+public final class NativeArraySpeedTestNativeArraySpeedTest15,347
+  public static void main(String[] args)main17,389
+
+Partitions.java,603
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical37,1911
+public final class PartitionsPartitions46,2113
+  ArrayList combolist;combolist49,2165
+  int Np,Ne;Np50,2188
+  int Np,Ne;Ne50,2188
+  boolean allowDuplicates;allowDuplicates51,2201
+  int[] pos;pos52,2228
+  private Partitions(int Ne,int Np,boolean allowDuplicates)Partitions54,2242
+ public static ArrayList createPartitionList(int Ne, int Np, boolean allowDuplicates)createPartitionList64,2404
+  private void comboLoop(int j_p)comboLoop83,2758
+  public static void main(String argv[])main106,3130
+
+PropertyMapper.java,1550
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical38,1912
+public class PropertyMapperPropertyMapper60,2753
+  public static final short NO_TRANSFORM = 0;NO_TRANSFORM62,2783
+  public static final short LOGIT = 1;LOGIT63,2829
+  public static final short LOGARITHM = 2;LOGARITHM64,2868
+  public static final short ABS = 3;ABS65,2911
+  private double defaultAndScalingValue=1.0;defaultAndScalingValue70,3015
+  private double maxValue=0;maxValue74,3116
+  private double minValue=1;minValue75,3145
+  private short mapType;mapType83,3260
+  public int propertyMasterIndx;propertyMasterIndx86,3332
+  public boolean isACoupledMapper = false;isACoupledMapper89,3473
+  public PropertyMapper[] coupledProperties=null;coupledProperties90,3516
+  public double[] coupledCoeffs=null;coupledCoeffs91,3566
+  public double[] coupledConst=null;coupledConst92,3604
+  public PropertyMapper(int propertyMasterIndx)PropertyMapper95,3682
+  public PropertyMapper(int propertyMasterIndx, short mapType)PropertyMapper102,3849
+  public PropertyMapper(int propertyMasterIndx, short mapType, double value1, double value2)PropertyMapper111,4139
+  public PropertyMapper(short mapType, double value1, double value2)PropertyMapper133,4703
+  public double getTrueValue(double transformedValue)getTrueValue154,5169
+  public double getTransformedValue(double trueValue)getTransformedValue187,5781
+  public double getFDSlope(double trueValue)getFDSlope221,6452
+  public void makeCoupled(int size)makeCoupled243,7012
+
+SparseDoubleMatrix2D.java,825
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical48,2459
+public class SparseDoubleMatrix2D extends cern.colt.matrix.impl.SparseDoubleMatrix2D  implements MatrixInterface2DSparseDoubleMatrix2D56,2690
+  public SparseDoubleMatrix2D(double[][] values)SparseDoubleMatrix2D58,2807
+  public SparseDoubleMatrix2D(int rows, int columns) SparseDoubleMatrix2D62,2880
+  public SparseDoubleMatrix2D(int rows, int columns, int initialCapacity, double minLoadFactor, double maxLoadFactor)SparseDoubleMatrix2D66,2964
+  public cern.colt.matrix.DoubleMatrix2D like(int rows, int columns) {like80,3891
+  public void lowerTriangularMult(double[] ans, cern.colt.matrix.DoubleMatrix1D rhs, int rowStart, int rowFinish)lowerTriangularMult91,4238
+  public DoubleMatrix1D like1D(int size) like1D106,4540
+
+Spline.java,888
+package au.csiro.JamesGunning.lib.Numerical;au.csiro.JamesGunning.lib.Numerical38,1912
+public final class SplineSpline51,2143
+  public double xa[];xa53,2171
+  public double ya[];ya54,2193
+  public double y2a[];y2a55,2215
+  private int last_indx=0;last_indx57,2292
+  public int n;n58,2319
+  ErrorHandler EH;EH60,2336
+  public static double ENDPOINT_THRESHOLD_FLAG = 0.99e30;ENDPOINT_THRESHOLD_FLAG66,2486
+  public Spline(double x[], double y[], int n, double yp1, double ypn, ErrorHandler EH)Spline85,3253
+  public static void main(String argv[])main97,3448
+  private void initialiseSpline(double yp1, double ypn)initialiseSpline145,4504
+  public double splint(double x, boolean useLastValueInSearch)splint192,5684
+  public double getXatMinOrMax(boolean restrictToSpecifiedSign, boolean seekMax)getXatMinOrMax237,6555
+  private int hunt(double x)hunt352,8882

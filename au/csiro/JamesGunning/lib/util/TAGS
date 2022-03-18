@@ -1,0 +1,156 @@
+
+au_csiro_JamesGunning_lib_util_BlasLapackUtil.h,70
+#define _Included_au_csiro_JamesGunning_lib_util_BlasLapackUtil6,205
+
+au_csiro_JamesGunning_lib_util_MathUtil.h,204
+#define _Included_au_csiro_JamesGunning_lib_util_MathUtil6,193
+#undef au_csiro_JamesGunning_lib_util_MathUtil_HALF_LOG_TWOPI10,290
+#define au_csiro_JamesGunning_lib_util_MathUtil_HALF_LOG_TWOPI 11,352
+
+BlasLapackUtilImp.c,189
+#define USE_GETPRIMITIVEARRAYCRITICAL 15,245
+JNIEXPORT jboolean JNICALL Java_au_csiro_JamesGunning_lib_util_BlasLapackUtil_dgemvNative17,286
+#undef USE_GETPRIMITIVEARRAYCRITICAL 97,2681
+
+MathUtilImp.c,444
+JNIEXPORT jdouble JNICALL Java_au_csiro_JamesGunning_lib_util_MathUtil_expNative(7,109
+JNIEXPORT jdouble JNICALL Java_au_csiro_JamesGunning_lib_util_MathUtil_logNative(12,244
+JNIEXPORT jdouble JNICALL Java_au_csiro_JamesGunning_lib_util_MathUtil_sinNative(17,379
+JNIEXPORT jdouble JNICALL Java_au_csiro_JamesGunning_lib_util_MathUtil_cosNative(21,513
+JNIEXPORT jdouble JNICALL Java_au_csiro_JamesGunning_lib_util_MathUtil_tanNative(25,647
+
+ArrayUtils.java,313
+public class ArrayUtils9,165
+  public static void copy(ArrayUtils.copy15,289
+  public static void copy(ArrayUtils.copy24,497
+  public static double[] prepend(ArrayUtils.prepend32,663
+  public static double[] append(ArrayUtils.append42,864
+  public static double[] subselect(ArrayUtils.subselect54,1145
+
+BlasLapackUtil.java,324
+public final class BlasLapackUtil13,211
+  public static String getFullLibraryPath(BlasLapackUtil.getFullLibraryPath60,1557
+  public static void main(BlasLapackUtil.main82,2055
+  public static final void dgemv(BlasLapackUtil.dgemv209,5049
+  private static final void dgemv_kernel(BlasLapackUtil.dgemv_kernel222,5324
+
+DebugPackageDumper.java,331
+public class DebugPackageDumper57,2376
+  public DebugPackageDumper(DebugPackageDumper.DebugPackageDumper86,3493
+  public void dumpPackage(DebugPackageDumper.dumpPackage104,4051
+  public static class SuTraceInfoDebugPackageDumper.SuTraceInfo335,10318
+	public SuTraceInfo(DebugPackageDumper.SuTraceInfo.SuTraceInfo345,10539
+
+DiffN.java,144
+public class DiffN10,198
+  public static void main(DiffN.main23,430
+  void run(DiffN.run87,2563
+  void showlines(DiffN.showlines210,5256
+
+FileUtil.java,104
+public class FileUtilDiffN.FileUtil12,171
+  public static void copyStream(FileUtil.copyStream19,324
+
+GeophysicsUtils.java,171
+public class GeophysicsUtils10,185
+public static final double zoeppritz_Rpp(GeophysicsUtils.zoeppritz_Rpp30,855
+  public static void main(GeophysicsUtils.main93,2481
+
+JNIPathUtil.java,147
+public final class JNIPathUtilGeophysicsUtils.JNIPathUtil40,1953
+  public static String getJNILibraryPath(JNIPathUtil.getJNILibraryPath66,2904
+
+LineSplitter.java,105
+public class LineSplitterJNIPathUtil.LineSplitter11,212
+  public void parse(LineSplitter.parse18,332
+
+MathUtil.java,1670
+public final class MathUtil17,310
+  public static String getFullLibraryPath(MathUtil.getFullLibraryPath62,1393
+  public static void main(MathUtil.main84,1898
+  public final static double exp(MathUtil.exp177,4165
+  public final static double log(MathUtil.log182,4273
+  public final static double sin(MathUtil.sin187,4381
+  public final static double cos(MathUtil.cos192,4489
+  public final static double tan(MathUtil.tan197,4597
+  public static final int sqr(MathUtil.sqr202,4705
+  public static final float sqr(MathUtil.sqr207,4764
+  public static final double sqr(MathUtil.sqr212,4827
+  public static final int cube(MathUtil.cube217,4892
+  public static final float cube(MathUtil.cube222,4954
+  public static final double cube(MathUtil.cube227,5020
+  public static final float fpow(MathUtil.fpow232,5090
+  public static final float fpow10(MathUtil.fpow10237,5180
+  public static final float fpow10(MathUtil.fpow10242,5267
+  public static final float flog10(MathUtil.flog10247,5355
+  public static final float flog10(MathUtil.flog10252,5439
+ public static final int factorial(MathUtil.factorial257,5524
+  public static final double fFloor(MathUtil.fFloor272,5745
+  public static final int fFloor_int(MathUtil.fFloor_int286,6047
+  public static final int fCeil_int(MathUtil.fCeil_int300,6326
+  public static final double fCeil(MathUtil.fCeil308,6468
+  public static final int[] getSubsets(MathUtil.getSubsets329,7303
+  public static final int binomial(MathUtil.binomial368,8087
+  public static final double[][] deepCopy(MathUtil.deepCopy393,8402
+  public static final double[][][] deepCopy(MathUtil.deepCopy403,8644
+
+MutableInteger.java,382
+public final class MutableInteger12,310
+  public MutableInteger(MutableInteger.MutableInteger19,427
+  public MutableInteger(MutableInteger.MutableInteger24,494
+  public MutableInteger set(MutableInteger.set31,573
+  public int intValue(MutableInteger.intValue37,658
+  public int hashCode(MutableInteger.hashCode43,762
+  public boolean equals(MutableInteger.equals49,865
+
+PowDoubleFunction.java,250
+public final class PowDoubleFunction 19,774
+  protected PowDoubleFunction(PowDoubleFunction.PowDoubleFunction29,1062
+  public final double apply(PowDoubleFunction.apply37,1224
+  public static PowDoubleFunction pow(PowDoubleFunction.pow56,1479
+
+SortableNumbers.java,533
+public class SortableNumbers 15,233
+  public SortableNumbers(SortableNumbers.SortableNumbers20,333
+  public SortableNumbers(SortableNumbers.SortableNumbers26,435
+  public void changeValue(SortableNumbers.changeValue32,543
+  public int compareTo(SortableNumbers.compareTo40,657
+  public int hashCode(SortableNumbers.hashCode49,920
+  public boolean equals(SortableNumbers.equals57,1092
+  public static class IndexSorter SortableNumbers.IndexSorter76,1339
+	public int compare(SortableNumbers.IndexSorter.compare81,1446
+
+SortUtils.java,79
+public class SortUtils 3,41
+  public int compareTo(SortUtils.compareTo8,129
+
+Util.java,1758
+public class Util18,393
+  public static void getStdinUserPrompt(Util.getStdinUserPrompt23,477
+  public static int getPID(Util.getPID49,1073
+  public static void writeGDBJavaScript(Util.writeGDBJavaScript88,1922
+  public static double parseDouble(Util.parseDouble118,2562
+  public static float parseFloat(Util.parseFloat134,2827
+  public static String fileBasename(Util.fileBasename152,3168
+  public static boolean matches(Util.matches165,3438
+  public static void print(Util.print175,3596
+ public static void print(Util.print195,3939
+ public static void print(Util.print214,4279
+  public static void print(Util.print236,4664
+  public static void print(Util.print250,4948
+  public static void printfileZO(Util.printfileZO270,5292
+ public static void printfileZO(Util.printfileZO297,5823
+  public static void printfileZO(Util.printfileZO329,6531
+ public static void printfileZO(Util.printfileZO359,7100
+public static void printfileZO(Util.printfileZO386,7651
+  public static void printfileZO(Util.printfileZO413,8199
+  public static void printfile(Util.printfile440,8751
+  public static void printfile(Util.printfile465,9205
+  public static void printfile(Util.printfile490,9656
+  public static void debugPrintf77Matrix(Util.debugPrintf77Matrix520,10263
+  public static void debugPrintMatrix(Util.debugPrintMatrix553,10895
+  public static void debugPrintMatrix(Util.debugPrintMatrix572,11212
+ public static void debugPrintMatrix(Util.debugPrintMatrix588,11462
+  public static void debugPrintMatrixToFile(Util.debugPrintMatrixToFile604,11733
+  public static void debugPrintMatrixToFile(Util.debugPrintMatrixToFile633,12397
+  public static void debugPrintMatrixToFile(Util.debugPrintMatrixToFile662,13043
